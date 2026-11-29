@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:42:35.421255+00:00",
+  "generated_at": "2026-11-29T03:41:17.657525+00:00",
   "items": [
     {
       "full_name": "elementalsouls/Claude-BugHunter",
@@ -13,28 +13,64 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,608",
+      "gained": "+1,367",
       "trend_windows": {
         "3d": {
-          "stars": 4857,
+          "stars": 4572,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 8712,
+          "stars": 8050,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 12231,
+          "stars": 11795,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 26292,
-      "forks": 2694,
+      "stars": 27458,
+      "forks": 2852,
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "updated_at": "2026-11-28T04:26:04Z"
+      "updated_at": "2026-11-28T22:47:16Z"
+    },
+    {
+      "full_name": "mjmirza/app-store-compliance",
+      "name": "mjmirza / app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), an",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+908",
+      "trend_windows": {
+        "3d": {
+          "stars": 2000,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3786,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5168,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 8692,
+      "forks": 698,
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "updated_at": "2026-11-28T21:17:28Z"
     },
     {
       "full_name": "obra/superpowers",
@@ -49,63 +85,28 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+922",
+      "gained": "+819",
       "trend_windows": {
         "3d": {
-          "stars": 2679,
+          "stars": 2595,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4522,
+          "stars": 4501,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 6193,
+          "stars": 6129,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 328432,
-      "forks": 29192,
+      "stars": 329225,
+      "forks": 29296,
       "url": "https://github.com/obra/superpowers",
-      "updated_at": "2026-11-26T11:33:33Z"
-    },
-    {
-      "full_name": "XiaoYouChR/Ghost-Downloader-3",
-      "name": "XiaoYouChR / Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "domains": [
-        "UI/UX"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+836",
-      "trend_windows": {
-        "3d": {
-          "stars": 2676,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 4855,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 6335,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 19975,
-      "forks": 1272,
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "updated_at": "2026-11-26T14:05:12Z"
+      "updated_at": "2026-11-28T05:13:56Z"
     },
     {
       "full_name": "firecrawl/firecrawl",
@@ -120,64 +121,99 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+822",
+      "gained": "+717",
       "trend_windows": {
         "3d": {
-          "stars": 3003,
+          "stars": 2585,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4918,
+          "stars": 4711,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 6839,
+          "stars": 6550,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 211783,
-      "forks": 11150,
+      "stars": 212384,
+      "forks": 11233,
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated_at": "2026-11-28T03:38:47Z"
+      "updated_at": "2026-11-28T13:04:53Z"
     },
     {
-      "full_name": "cathrynlavery/diagram-design",
-      "name": "cathrynlavery / diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "name": "XiaoYouChR / Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
       "domains": [
-        "AI/ML",
         "UI/UX"
       ],
       "roles": [
-        "Agent"
+        "Framework"
       ],
-      "language": "HTML",
-      "color": "#77736b",
-      "gained": "+725",
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+654",
       "trend_windows": {
         "3d": {
-          "stars": 2821,
+          "stars": 2379,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4243,
+          "stars": 4422,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 5344,
+          "stars": 6210,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 74524,
-      "forks": 5030,
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "updated_at": "2026-11-26T19:48:58Z"
+      "stars": 20583,
+      "forks": 1350,
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "updated_at": "2026-11-28T12:41:25Z"
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "name": "HKUDS / CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+561",
+      "trend_windows": {
+        "3d": {
+          "stars": 1973,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4153,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5642,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 67621,
+      "forks": 6247,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "updated_at": "2026-11-20T10:05:15Z"
     },
     {
       "full_name": "zhouxiaoka/autoclip",
@@ -193,135 +229,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+718",
+      "gained": "+513",
       "trend_windows": {
         "3d": {
-          "stars": 2372,
+          "stars": 2005,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4259,
+          "stars": 3865,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 5583,
+          "stars": 5413,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 17673,
-      "forks": 2498,
+      "stars": 18197,
+      "forks": 2592,
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "updated_at": "2026-11-27T16:59:46Z"
-    },
-    {
-      "full_name": "HKUDS/CLI-Anything",
-      "name": "HKUDS / CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Agent",
-        "CLI"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+666",
-      "trend_windows": {
-        "3d": {
-          "stars": 2518,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 4382,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 5850,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 67085,
-      "forks": 6172,
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "updated_at": "2026-11-20T10:05:15Z"
-    },
-    {
-      "full_name": "jingyaogong/minimind",
-      "name": "jingyaogong / minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+660",
-      "trend_windows": {
-        "3d": {
-          "stars": 2188,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 3743,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 5078,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 72276,
-      "forks": 9452,
-      "url": "https://github.com/jingyaogong/minimind",
-      "updated_at": "2026-11-26T08:55:11Z"
-    },
-    {
-      "full_name": "mjmirza/app-store-compliance",
-      "name": "mjmirza / app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), an",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "Shell",
-      "color": "#77736b",
-      "gained": "+530",
-      "trend_windows": {
-        "3d": {
-          "stars": 1950,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 3639,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 4980,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 7998,
-      "forks": 603,
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "updated_at": "2026-11-28T04:28:19Z"
+      "updated_at": "2026-11-28T15:53:02Z"
     },
     {
       "full_name": "toeverything/AFFiNE",
@@ -335,28 +264,99 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+474",
+      "gained": "+498",
       "trend_windows": {
         "3d": {
-          "stars": 1573,
+          "stars": 1497,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 2752,
+          "stars": 2655,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 3868,
+          "stars": 3792,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 79526,
-      "forks": 5844,
+      "stars": 79957,
+      "forks": 5930,
       "url": "https://github.com/toeverything/AFFiNE",
-      "updated_at": "2026-11-28T03:57:56Z"
+      "updated_at": "2026-11-29T03:37:13Z"
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "name": "cathrynlavery / diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "HTML",
+      "color": "#77736b",
+      "gained": "+495",
+      "trend_windows": {
+        "3d": {
+          "stars": 2175,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4118,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5256,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 75003,
+      "forks": 5114,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "updated_at": "2026-11-26T19:48:58Z"
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "name": "jingyaogong / minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+395",
+      "trend_windows": {
+        "3d": {
+          "stars": 1757,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3310,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4626,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 72609,
+      "forks": 9539,
+      "url": "https://github.com/jingyaogong/minimind",
+      "updated_at": "2026-11-26T08:55:11Z"
     }
   ]
 }
