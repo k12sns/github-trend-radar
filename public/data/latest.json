@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:41:17.657525+00:00",
+  "generated_at": "2026-11-30T04:09:23.958589+00:00",
   "items": [
     {
       "full_name": "elementalsouls/Claude-BugHunter",
@@ -13,64 +13,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,367",
+      "gained": "+1,221",
       "trend_windows": {
         "3d": {
-          "stars": 4572,
+          "stars": 4196,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 8050,
+          "stars": 7445,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 11795,
+          "stars": 11300,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 27458,
-      "forks": 2852,
+      "stars": 28814,
+      "forks": 2966,
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "updated_at": "2026-11-28T22:47:16Z"
-    },
-    {
-      "full_name": "mjmirza/app-store-compliance",
-      "name": "mjmirza / app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), an",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "Shell",
-      "color": "#77736b",
-      "gained": "+908",
-      "trend_windows": {
-        "3d": {
-          "stars": 2000,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 3786,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 5168,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 8692,
-      "forks": 698,
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "updated_at": "2026-11-28T21:17:28Z"
+      "updated_at": "2026-11-29T23:47:10Z"
     },
     {
       "full_name": "obra/superpowers",
@@ -85,28 +49,64 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+819",
+      "gained": "+826",
       "trend_windows": {
         "3d": {
-          "stars": 2595,
+          "stars": 2567,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4501,
+          "stars": 4324,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 6129,
+          "stars": 6167,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 329225,
-      "forks": 29296,
+      "stars": 330016,
+      "forks": 29405,
       "url": "https://github.com/obra/superpowers",
       "updated_at": "2026-11-28T05:13:56Z"
+    },
+    {
+      "full_name": "mjmirza/app-store-compliance",
+      "name": "mjmirza / app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), an",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+715",
+      "trend_windows": {
+        "3d": {
+          "stars": 2153,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3573,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5262,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 9262,
+      "forks": 765,
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "updated_at": "2026-11-30T04:06:18Z"
     },
     {
       "full_name": "firecrawl/firecrawl",
@@ -121,63 +121,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+717",
+      "gained": "+655",
       "trend_windows": {
         "3d": {
-          "stars": 2585,
+          "stars": 2194,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4711,
+          "stars": 4375,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 6550,
+          "stars": 6290,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 212384,
-      "forks": 11233,
+      "stars": 213093,
+      "forks": 11321,
       "url": "https://github.com/firecrawl/firecrawl",
-      "updated_at": "2026-11-28T13:04:53Z"
-    },
-    {
-      "full_name": "XiaoYouChR/Ghost-Downloader-3",
-      "name": "XiaoYouChR / Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "domains": [
-        "UI/UX"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+654",
-      "trend_windows": {
-        "3d": {
-          "stars": 2379,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 4422,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 6210,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 20583,
-      "forks": 1350,
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "updated_at": "2026-11-28T12:41:25Z"
+      "updated_at": "2026-11-29T19:41:16Z"
     },
     {
       "full_name": "HKUDS/CLI-Anything",
@@ -192,28 +157,63 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+561",
+      "gained": "+622",
       "trend_windows": {
         "3d": {
-          "stars": 1973,
+          "stars": 1849,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4153,
+          "stars": 3701,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 5642,
+          "stars": 5565,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 67621,
-      "forks": 6247,
+      "stars": 68319,
+      "forks": 6348,
       "url": "https://github.com/HKUDS/CLI-Anything",
       "updated_at": "2026-11-20T10:05:15Z"
+    },
+    {
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "name": "XiaoYouChR / Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+614",
+      "trend_windows": {
+        "3d": {
+          "stars": 2104,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3944,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 6123,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 21287,
+      "forks": 1436,
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "updated_at": "2026-11-29T16:37:51Z"
     },
     {
       "full_name": "zhouxiaoka/autoclip",
@@ -229,63 +229,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+513",
+      "gained": "+557",
       "trend_windows": {
         "3d": {
-          "stars": 2005,
+          "stars": 1788,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3865,
+          "stars": 3442,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 5413,
+          "stars": 5329,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 18197,
-      "forks": 2592,
+      "stars": 18811,
+      "forks": 2688,
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "updated_at": "2026-11-28T15:53:02Z"
-    },
-    {
-      "full_name": "toeverything/AFFiNE",
-      "name": "toeverything / AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+498",
-      "trend_windows": {
-        "3d": {
-          "stars": 1497,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2655,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 3792,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 79957,
-      "forks": 5930,
-      "url": "https://github.com/toeverything/AFFiNE",
-      "updated_at": "2026-11-29T03:37:13Z"
+      "updated_at": "2026-11-30T02:39:06Z"
     },
     {
       "full_name": "cathrynlavery/diagram-design",
@@ -300,28 +265,63 @@
       ],
       "language": "HTML",
       "color": "#77736b",
-      "gained": "+495",
+      "gained": "+530",
       "trend_windows": {
         "3d": {
-          "stars": 2175,
+          "stars": 1750,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4118,
+          "stars": 3846,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 5256,
+          "stars": 5268,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 75003,
-      "forks": 5114,
+      "stars": 75611,
+      "forks": 5201,
       "url": "https://github.com/cathrynlavery/diagram-design",
       "updated_at": "2026-11-26T19:48:58Z"
+    },
+    {
+      "full_name": "toeverything/AFFiNE",
+      "name": "toeverything / AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+458",
+      "trend_windows": {
+        "3d": {
+          "stars": 1430,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2529,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3708,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 80443,
+      "forks": 6004,
+      "url": "https://github.com/toeverything/AFFiNE",
+      "updated_at": "2026-11-30T03:46:37Z"
     },
     {
       "full_name": "jingyaogong/minimind",
@@ -335,26 +335,26 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+395",
+      "gained": "+353",
       "trend_windows": {
         "3d": {
-          "stars": 1757,
+          "stars": 1408,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3310,
+          "stars": 2936,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 4626,
+          "stars": 4491,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 72609,
-      "forks": 9539,
+      "stars": 73109,
+      "forks": 9654,
       "url": "https://github.com/jingyaogong/minimind",
       "updated_at": "2026-11-26T08:55:11Z"
     }
