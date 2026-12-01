@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:09:23.958589+00:00",
+  "generated_at": "2026-12-01T11:42:52.025181+00:00",
   "items": [
     {
       "full_name": "elementalsouls/Claude-BugHunter",
@@ -13,28 +13,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,221",
+      "gained": "+1,590",
       "trend_windows": {
         "3d": {
-          "stars": 4196,
+          "stars": 4178,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 7445,
+          "stars": 7383,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 11300,
+          "stars": 10861,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 28814,
-      "forks": 2966,
+      "stars": 30891,
+      "forks": 3149,
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "updated_at": "2026-11-29T23:47:10Z"
+      "updated_at": "2026-12-01T04:35:35Z"
     },
     {
       "full_name": "obra/superpowers",
@@ -49,33 +49,33 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+826",
+      "gained": "+1,020",
       "trend_windows": {
         "3d": {
-          "stars": 2567,
+          "stars": 2665,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4324,
+          "stars": 4441,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 6167,
+          "stars": 6347,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 330016,
-      "forks": 29405,
+      "stars": 331261,
+      "forks": 29545,
       "url": "https://github.com/obra/superpowers",
       "updated_at": "2026-11-28T05:13:56Z"
     },
     {
-      "full_name": "mjmirza/app-store-compliance",
-      "name": "mjmirza / app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), an",
+      "full_name": "cathrynlavery/diagram-design",
+      "name": "cathrynlavery / diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "domains": [
         "AI/ML",
         "UI/UX"
@@ -83,102 +83,30 @@
       "roles": [
         "Agent"
       ],
-      "language": "Shell",
+      "language": "HTML",
       "color": "#77736b",
-      "gained": "+715",
+      "gained": "+893",
       "trend_windows": {
         "3d": {
-          "stars": 2153,
+          "stars": 1918,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3573,
+          "stars": 3598,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 5262,
+          "stars": 5541,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 9262,
-      "forks": 765,
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "updated_at": "2026-11-30T04:06:18Z"
-    },
-    {
-      "full_name": "firecrawl/firecrawl",
-      "name": "firecrawl / firecrawl",
-      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent",
-        "API"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+655",
-      "trend_windows": {
-        "3d": {
-          "stars": 2194,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 4375,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 6290,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 213093,
-      "forks": 11321,
-      "url": "https://github.com/firecrawl/firecrawl",
-      "updated_at": "2026-11-29T19:41:16Z"
-    },
-    {
-      "full_name": "HKUDS/CLI-Anything",
-      "name": "HKUDS / CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Agent",
-        "CLI"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+622",
-      "trend_windows": {
-        "3d": {
-          "stars": 1849,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 3701,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 5565,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 68319,
-      "forks": 6348,
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "updated_at": "2026-11-20T10:05:15Z"
+      "stars": 76740,
+      "forks": 5346,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "updated_at": "2026-12-01T10:20:46Z"
     },
     {
       "full_name": "XiaoYouChR/Ghost-Downloader-3",
@@ -192,28 +120,64 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+614",
+      "gained": "+826",
       "trend_windows": {
         "3d": {
-          "stars": 2104,
+          "stars": 2094,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3944,
+          "stars": 3819,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 6123,
+          "stars": 5862,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 21287,
-      "forks": 1436,
+      "stars": 22409,
+      "forks": 1572,
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "updated_at": "2026-11-29T16:37:51Z"
+      "updated_at": "2026-12-01T08:05:04Z"
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "name": "firecrawl / firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "SDK"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+814",
+      "trend_windows": {
+        "3d": {
+          "stars": 2186,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4054,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 6180,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 214108,
+      "forks": 11401,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "updated_at": "2026-12-01T08:49:56Z"
     },
     {
       "full_name": "zhouxiaoka/autoclip",
@@ -229,99 +193,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+557",
+      "gained": "+796",
       "trend_windows": {
         "3d": {
-          "stars": 1788,
+          "stars": 1866,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3442,
+          "stars": 3358,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 5329,
+          "stars": 5218,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 18811,
-      "forks": 2688,
+      "stars": 19902,
+      "forks": 2843,
       "url": "https://github.com/zhouxiaoka/autoclip",
-      "updated_at": "2026-11-30T02:39:06Z"
-    },
-    {
-      "full_name": "cathrynlavery/diagram-design",
-      "name": "cathrynlavery / diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "HTML",
-      "color": "#77736b",
-      "gained": "+530",
-      "trend_windows": {
-        "3d": {
-          "stars": 1750,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 3846,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 5268,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 75611,
-      "forks": 5201,
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "updated_at": "2026-11-26T19:48:58Z"
-    },
-    {
-      "full_name": "toeverything/AFFiNE",
-      "name": "toeverything / AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+458",
-      "trend_windows": {
-        "3d": {
-          "stars": 1430,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2529,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 3708,
-          "observed": 7,
-          "days": 7
-        }
-      },
-      "stars": 80443,
-      "forks": 6004,
-      "url": "https://github.com/toeverything/AFFiNE",
-      "updated_at": "2026-11-30T03:46:37Z"
+      "updated_at": "2026-12-01T09:23:30Z"
     },
     {
       "full_name": "jingyaogong/minimind",
@@ -335,28 +228,135 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+353",
+      "gained": "+696",
       "trend_windows": {
         "3d": {
-          "stars": 1408,
+          "stars": 1444,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 2936,
+          "stars": 2806,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 4491,
+          "stars": 4359,
           "observed": 7,
           "days": 7
         }
       },
-      "stars": 73109,
-      "forks": 9654,
+      "stars": 74071,
+      "forks": 9820,
       "url": "https://github.com/jingyaogong/minimind",
       "updated_at": "2026-11-26T08:55:11Z"
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "name": "HKUDS / CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+617",
+      "trend_windows": {
+        "3d": {
+          "stars": 1800,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3212,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5392,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 69136,
+      "forks": 6476,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "updated_at": "2026-11-20T10:05:15Z"
+    },
+    {
+      "full_name": "mjmirza/app-store-compliance",
+      "name": "mjmirza / app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), an",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+569",
+      "trend_windows": {
+        "3d": {
+          "stars": 2192,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3284,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5070,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 9997,
+      "forks": 846,
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "updated_at": "2026-12-01T11:30:54Z"
+    },
+    {
+      "full_name": "toeverything/AFFiNE",
+      "name": "toeverything / AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+489",
+      "trend_windows": {
+        "3d": {
+          "stars": 1445,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2444,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3602,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 81067,
+      "forks": 6093,
+      "url": "https://github.com/toeverything/AFFiNE",
+      "updated_at": "2026-12-01T11:40:39Z"
     }
   ]
 }
