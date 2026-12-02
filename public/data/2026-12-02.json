@@ -1,0 +1,327 @@
+{
+  "generated_at": "2026-12-02T18:09:46.407656+00:00",
+  "items": [
+    {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "name": "elementalsouls / Claude-BugHunter",
+      "description": "Claude Code를 위한 버그 헌팅 및 레드팀 작업용 스킬 번들로, 취약점 클래스별 탐지 패턴과 공격 매트릭스를 제공합니다.",
+      "domains": [
+        "Security",
+        "AI/ML"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,593",
+      "trend_windows": {
+        "3d": {
+          "stars": 4404,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 7379,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 10628,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 32856,
+      "forks": 3291,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "updated_at": "2026-12-02T07:01:33Z"
+    },
+    {
+      "full_name": "obra/superpowers",
+      "name": "obra / superpowers",
+      "description": "코딩 에이전트를 위한 에이전틱 스킬 프레임워크 및 소프트웨어 개발 방법론입니다.",
+      "domains": [
+        "Developer Tools",
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+975",
+      "trend_windows": {
+        "3d": {
+          "stars": 2821,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4562,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 6319,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 331244,
+      "forks": 29641,
+      "url": "https://github.com/obra/superpowers",
+      "updated_at": "2026-11-28T05:13:56Z"
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "name": "firecrawl / firecrawl",
+      "description": "웹 페이지를 LLM이 이해하기 쉬운 마크다운이나 구조화된 데이터로 변환하여 에이전트에게 연결하는 지식 인프라입니다.",
+      "domains": [
+        "Data",
+        "AI/ML"
+      ],
+      "roles": [
+        "SDK"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+842",
+      "trend_windows": {
+        "3d": {
+          "stars": 2311,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3850,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 6031,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 215140,
+      "forks": 11469,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "updated_at": "2026-12-02T15:41:06Z"
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "name": "cathrynlavery / diagram-design",
+      "description": "AI 에이전트가 HTML과 SVG를 사용하여 브랜드 맞춤형 다이어그램을 직접 생성할 수 있게 돕는 스킬 세트입니다.",
+      "domains": [
+        "UI/UX",
+        "Developer Tools"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "HTML",
+      "color": "#77736b",
+      "gained": "+807",
+      "trend_windows": {
+        "3d": {
+          "stars": 2230,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3450,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5546,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 77735,
+      "forks": 5422,
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "updated_at": "2026-12-01T23:45:54Z"
+    },
+    {
+      "full_name": "zhouxiaoka/autoclip",
+      "name": "zhouxiaoka / autoclip",
+      "description": "긴 영상을 자동으로 분석해 숏폼 콘텐츠로 편집하고 자막과 커버를 생성하는 로컬 우선 AI 비디오 클리핑 도구입니다.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Automation"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+793",
+      "trend_windows": {
+        "3d": {
+          "stars": 2146,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3377,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5031,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 20862,
+      "forks": 2925,
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "updated_at": "2026-12-02T17:04:00Z"
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "name": "HKUDS / CLI-Anything",
+      "description": "다양한 소프트웨어를 AI 에이전트가 제어할 수 있도록 CLI 하네스로 변환하여 연결하는 허브 프로젝트입니다.",
+      "domains": [
+        "Developer Tools",
+        "AI/ML"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+578",
+      "trend_windows": {
+        "3d": {
+          "stars": 1817,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3044,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4896,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 69837,
+      "forks": 6554,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "updated_at": "2026-11-20T10:05:15Z"
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "name": "jingyaogong / minimind",
+      "description": "개인 GPU에서도 빠르게 학습 및 복제가 가능한 64M 규모의 초소형 언어 모델(LLM) 구현 프로젝트입니다.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Model"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+557",
+      "trend_windows": {
+        "3d": {
+          "stars": 1606,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2661,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4189,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 74738,
+      "forks": 9910,
+      "url": "https://github.com/jingyaogong/minimind",
+      "updated_at": "2026-11-26T08:55:11Z"
+    },
+    {
+      "full_name": "toeverything/AFFiNE",
+      "name": "toeverything / AFFiNE",
+      "description": "문서 작성, 화이트보드, 데이터베이스 기능을 통합한 오픈소스 지식 베이스 및 협업 워크스페이스입니다.",
+      "domains": [
+        "UI/UX",
+        "Web"
+      ],
+      "roles": [
+        "Editor"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+466",
+      "trend_windows": {
+        "3d": {
+          "stars": 1413,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2385,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3484,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 81643,
+      "forks": 6127,
+      "url": "https://github.com/toeverything/AFFiNE",
+      "updated_at": "2026-12-02T18:07:32Z"
+    },
+    {
+      "full_name": "google-labs-code/stitch-skills",
+      "name": "google-labs-code / stitch-skills",
+      "description": "Stitch MCP 서버와 연동하여 다양한 코딩 에이전트에서 사용할 수 있도록 설계된 에이전트 스킬 라이브러리입니다.",
+      "domains": [
+        "Developer Tools",
+        "AI/ML"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+399",
+      "trend_windows": {
+        "3d": {
+          "stars": 399,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 399,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 399,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 15612,
+      "forks": 1855,
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "updated_at": "2026-12-01T18:35:50Z"
+    }
+  ]
+}
