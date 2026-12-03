@@ -1,0 +1,226 @@
+{
+  "generated_at": "2026-12-03T22:04:06.898964+00:00",
+  "items": [
+    {
+      "full_name": "firecrawl/firecrawl",
+      "name": "firecrawl / firecrawl",
+      "description": "AI 에이전트를 위한 웹 크롤링 및 데이터 추출 인프라. 로컬·클라우드·셀프호스팅 모두 지원하며 검색, 스크래핑, 구조화된 마크다운 출력을 제공합니다.",
+      "domains": [
+        "Developer Tools",
+        "Data"
+      ],
+      "roles": [
+        "CLI",
+        "API"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+969",
+      "trend_windows": {
+        "3d": {
+          "stars": 2625,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3997,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5865,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 216191,
+      "forks": 11533,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "updated_at": "2026-12-03T20:34:25Z"
+    },
+    {
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "name": "XiaoYouChR / Ghost-Downloader-3",
+      "description": "HTTP, FTP, BitTorrent, 마그넷 등 다양한 프로토콜을 지원하는 크로스플랫폼 다운로드 매니저. Qt/PySide6 기반 GUI와 비동기 엔진을 갖췄습니다.",
+      "domains": [
+        "Developer Tools",
+        "Infrastructure"
+      ],
+      "roles": [
+        "CLI",
+        "Automation"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+834",
+      "trend_windows": {
+        "3d": {
+          "stars": 2274,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3764,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5604,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 24219,
+      "forks": 1713,
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "updated_at": "2026-12-03T12:32:53Z"
+    },
+    {
+      "full_name": "zhouxiaoka/autoclip",
+      "name": "zhouxiaoka / autoclip",
+      "description": "로컬 퍼스트 AI 비디오 클리핑 도구. 긴 영상에서 하이라이트를 자동 추출해 자막, 썸네일, 발행 문구까지 생성하며 MCP 서버로 에이전트 연동도 지원합니다.",
+      "domains": [
+        "AI/ML",
+        "Developer Tools"
+      ],
+      "roles": [
+        "CLI",
+        "Automation"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+702",
+      "trend_windows": {
+        "3d": {
+          "stars": 2291,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3361,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4853,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 21541,
+      "forks": 2987,
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "updated_at": "2026-12-03T16:49:39Z"
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "name": "HKUDS / CLI-Anything",
+      "description": "임의의 소프트웨어를 에이전트 네이티브 CLI로 래핑하는 프레임워크. 커뮤니티 허브를 통해 다양한 도구의 CLI 하네스를 배포·관리합니다.",
+      "domains": [
+        "Developer Tools",
+        "Infrastructure"
+      ],
+      "roles": [
+        "CLI",
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+588",
+      "trend_windows": {
+        "3d": {
+          "stars": 1783,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2966,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4378,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 70488,
+      "forks": 6612,
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "updated_at": "2026-11-20T10:05:15Z"
+    },
+    {
+      "full_name": "jingyaogong/minimind",
+      "name": "jingyaogong / minimind",
+      "description": "PyTorch 네이티브로 구현한 64M 파라미터 초소형 LLM 전체 학습 파이프라인. 프리트레인·SFT·RLHF·MoE·멀티모달 확장까지 단일 레포에서 재현 가능합니다.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Model",
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+512",
+      "trend_windows": {
+        "3d": {
+          "stars": 1765,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2513,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3875,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 75260,
+      "forks": 9971,
+      "url": "https://github.com/jingyaogong/minimind",
+      "updated_at": "2026-11-26T08:55:11Z"
+    },
+    {
+      "full_name": "toeverything/AFFiNE",
+      "name": "toeverything / AFFiNE",
+      "description": "Notion·Miro 대안인 올인원 지식 베이스. 문서·화이트보드·데이터베이스를 캔버스 위에 융합하고 CRDT 기반 로컬 퍼스트 동기화를 제공합니다.",
+      "domains": [
+        "Web",
+        "Developer Tools"
+      ],
+      "roles": [
+        "Editor",
+        "Framework"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+448",
+      "trend_windows": {
+        "3d": {
+          "stars": 1403,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2359,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3358,
+          "observed": 7,
+          "days": 7
+        }
+      },
+      "stars": 82107,
+      "forks": 6167,
+      "url": "https://github.com/toeverything/AFFiNE",
+      "updated_at": "2026-12-03T22:03:36Z"
+    }
+  ]
+}
