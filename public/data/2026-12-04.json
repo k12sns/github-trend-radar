@@ -1,0 +1,359 @@
+{
+  "generated_at": "2026-12-04T11:30:34.868819+00:00",
+  "items": [
+    {
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+743",
+      "trend_windows": {
+        "3d": {
+          "stars": 743,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 743,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 743,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 338914,
+      "forks": 28603,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-04T09:07:10Z"
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "name": "andrewyng / openworker",
+      "description": "Python 프로젝트입니다.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+291",
+      "trend_windows": {
+        "3d": {
+          "stars": 291,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 291,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 291,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 20173,
+      "forks": 2899,
+      "url": "https://github.com/andrewyng/openworker",
+      "updated_at": "2026-12-04T06:07:15Z"
+    },
+    {
+      "full_name": "cursor/plugins",
+      "name": "cursor / plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+279",
+      "trend_windows": {
+        "3d": {
+          "stars": 279,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 279,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 279,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 21513,
+      "forks": 2582,
+      "url": "https://github.com/cursor/plugins",
+      "updated_at": "2026-12-04T11:29:23Z"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "name": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+222",
+      "trend_windows": {
+        "3d": {
+          "stars": 222,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 222,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 222,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 16697,
+      "forks": 1143,
+      "url": "https://github.com/thesysdev/openui",
+      "updated_at": "2026-12-04T11:29:47Z"
+    },
+    {
+      "full_name": "TauricResearch/TradingAgents",
+      "name": "TauricResearch / TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+212",
+      "trend_windows": {
+        "3d": {
+          "stars": 212,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 212,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 212,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 124713,
+      "forks": 23847,
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "updated_at": "2026-12-01T22:10:33Z"
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "ChromeDevTools / chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "API"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+156",
+      "trend_windows": {
+        "3d": {
+          "stars": 156,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 156,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 156,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 60439,
+      "forks": 4859,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "updated_at": "2026-12-03T15:55:33Z"
+    },
+    {
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "name": "ravindu644 / Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Kotlin",
+      "color": "#77736b",
+      "gained": "+134",
+      "trend_windows": {
+        "3d": {
+          "stars": 134,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 134,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 134,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 2871,
+      "forks": 306,
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "updated_at": "2026-12-04T09:21:24Z"
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "name": "Infisical / infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+102",
+      "trend_windows": {
+        "3d": {
+          "stars": 102,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 102,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 102,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 31081,
+      "forks": 2517,
+      "url": "https://github.com/Infisical/infisical",
+      "updated_at": "2026-12-04T10:28:01Z"
+    },
+    {
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "name": "Universidade-Livre / ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Other",
+      "color": "#77736b",
+      "gained": "+58",
+      "trend_windows": {
+        "3d": {
+          "stars": 58,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 58,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 58,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 21191,
+      "forks": 1708,
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "updated_at": "2026-05-20T23:56:38Z"
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "name": "bitcoin / bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+47",
+      "trend_windows": {
+        "3d": {
+          "stars": 47,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 47,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 47,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 90863,
+      "forks": 39474,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "updated_at": "2026-12-03T15:58:27Z"
+    }
+  ]
+}
