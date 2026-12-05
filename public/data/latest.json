@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:30:34.868819+00:00",
+  "generated_at": "2026-12-05T04:14:30.515978+00:00",
   "items": [
     {
       "full_name": "mattpocock/skills",
@@ -13,28 +13,28 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+743",
+      "gained": "+694",
       "trend_windows": {
         "3d": {
-          "stars": 743,
-          "observed": 1,
+          "stars": 1437,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 743,
-          "observed": 1,
+          "stars": 1437,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 743,
-          "observed": 1,
+          "stars": 1437,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 338914,
-      "forks": 28603,
+      "stars": 339671,
+      "forks": 28727,
       "url": "https://github.com/mattpocock/skills",
-      "updated_at": "2026-12-04T09:07:10Z"
+      "updated_at": "2026-12-04T20:12:35Z"
     },
     {
       "full_name": "andrewyng/openworker",
@@ -48,26 +48,26 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+291",
+      "gained": "+297",
       "trend_windows": {
         "3d": {
-          "stars": 291,
-          "observed": 1,
+          "stars": 588,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 291,
-          "observed": 1,
+          "stars": 588,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 291,
-          "observed": 1,
+          "stars": 588,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 20173,
-      "forks": 2899,
+      "stars": 20482,
+      "forks": 2963,
       "url": "https://github.com/andrewyng/openworker",
       "updated_at": "2026-12-04T06:07:15Z"
     },
@@ -86,25 +86,25 @@
       "gained": "+279",
       "trend_windows": {
         "3d": {
-          "stars": 279,
-          "observed": 1,
+          "stars": 558,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 279,
-          "observed": 1,
+          "stars": 558,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 279,
-          "observed": 1,
+          "stars": 558,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 21513,
-      "forks": 2582,
+      "stars": 21694,
+      "forks": 2640,
       "url": "https://github.com/cursor/plugins",
-      "updated_at": "2026-12-04T11:29:23Z"
+      "updated_at": "2026-12-05T00:36:25Z"
     },
     {
       "full_name": "thesysdev/openui",
@@ -119,28 +119,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+222",
+      "gained": "+231",
       "trend_windows": {
         "3d": {
-          "stars": 222,
-          "observed": 1,
+          "stars": 453,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 222,
-          "observed": 1,
+          "stars": 453,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 222,
-          "observed": 1,
+          "stars": 453,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 16697,
-      "forks": 1143,
+      "stars": 17326,
+      "forks": 1208,
       "url": "https://github.com/thesysdev/openui",
-      "updated_at": "2026-12-04T11:29:47Z"
+      "updated_at": "2026-12-05T03:13:21Z"
     },
     {
       "full_name": "TauricResearch/TradingAgents",
@@ -154,28 +154,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+212",
+      "gained": "+215",
       "trend_windows": {
         "3d": {
-          "stars": 212,
-          "observed": 1,
+          "stars": 427,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 212,
-          "observed": 1,
+          "stars": 427,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 212,
-          "observed": 1,
+          "stars": 427,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 124713,
-      "forks": 23847,
+      "stars": 125212,
+      "forks": 23939,
       "url": "https://github.com/TauricResearch/TradingAgents",
-      "updated_at": "2026-12-01T22:10:33Z"
+      "updated_at": "2026-12-04T19:03:17Z"
     },
     {
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
@@ -190,26 +190,26 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+156",
+      "gained": "+158",
       "trend_windows": {
         "3d": {
-          "stars": 156,
-          "observed": 1,
+          "stars": 314,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 156,
-          "observed": 1,
+          "stars": 314,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 156,
-          "observed": 1,
+          "stars": 314,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 60439,
-      "forks": 4859,
+      "stars": 60660,
+      "forks": 4920,
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "updated_at": "2026-12-03T15:55:33Z"
     },
@@ -226,26 +226,26 @@
       ],
       "language": "Kotlin",
       "color": "#77736b",
-      "gained": "+134",
+      "gained": "+135",
       "trend_windows": {
         "3d": {
-          "stars": 134,
-          "observed": 1,
+          "stars": 269,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 134,
-          "observed": 1,
+          "stars": 269,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 134,
-          "observed": 1,
+          "stars": 269,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 2871,
-      "forks": 306,
+      "stars": 3133,
+      "forks": 368,
       "url": "https://github.com/ravindu644/Droidspaces-OSS",
       "updated_at": "2026-12-04T09:21:24Z"
     },
@@ -262,63 +262,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+102",
+      "gained": "+66",
       "trend_windows": {
         "3d": {
-          "stars": 102,
-          "observed": 1,
+          "stars": 168,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 102,
-          "observed": 1,
+          "stars": 168,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 102,
-          "observed": 1,
+          "stars": 168,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 31081,
-      "forks": 2517,
+      "stars": 31439,
+      "forks": 2581,
       "url": "https://github.com/Infisical/infisical",
-      "updated_at": "2026-12-04T10:28:01Z"
-    },
-    {
-      "full_name": "Universidade-Livre/ciencia-da-computacao",
-      "name": "Universidade-Livre / ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Other",
-      "color": "#77736b",
-      "gained": "+58",
-      "trend_windows": {
-        "3d": {
-          "stars": 58,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 58,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 58,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 21191,
-      "forks": 1708,
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "updated_at": "2026-05-20T23:56:38Z"
+      "updated_at": "2026-12-05T04:04:54Z"
     },
     {
       "full_name": "bitcoin/bitcoin",
@@ -332,28 +297,63 @@
       ],
       "language": "C++",
       "color": "#b23ad5",
-      "gained": "+47",
+      "gained": "+49",
       "trend_windows": {
         "3d": {
-          "stars": 47,
-          "observed": 1,
+          "stars": 96,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 47,
-          "observed": 1,
+          "stars": 96,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 47,
-          "observed": 1,
+          "stars": 96,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 90863,
-      "forks": 39474,
+      "stars": 91078,
+      "forks": 39542,
       "url": "https://github.com/bitcoin/bitcoin",
-      "updated_at": "2026-12-03T15:58:27Z"
+      "updated_at": "2026-12-04T16:36:47Z"
+    },
+    {
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "name": "Universidade-Livre / ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Other",
+      "color": "#77736b",
+      "gained": "+59",
+      "trend_windows": {
+        "3d": {
+          "stars": 117,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 117,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 117,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 21339,
+      "forks": 1746,
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "updated_at": "2026-05-20T23:56:38Z"
     }
   ]
 }
