@@ -1,0 +1,360 @@
+{
+  "generated_at": "2026-12-06T03:53:24.906852+00:00",
+  "items": [
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "name": "VoltAgent / awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Other",
+      "color": "#77736b",
+      "gained": "+1,600",
+      "trend_windows": {
+        "3d": {
+          "stars": 1600,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1600,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1600,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 134969,
+      "forks": 14840,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "updated_at": "2026-12-02T21:06:00Z"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+1,125",
+      "trend_windows": {
+        "3d": {
+          "stars": 2562,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2562,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2562,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 340597,
+      "forks": 28901,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-05T12:05:08Z"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "name": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+964",
+      "trend_windows": {
+        "3d": {
+          "stars": 1417,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1417,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1417,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 18355,
+      "forks": 1345,
+      "url": "https://github.com/thesysdev/openui",
+      "updated_at": "2026-12-05T23:37:17Z"
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "name": "Niko1221 / Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+804",
+      "trend_windows": {
+        "3d": {
+          "stars": 804,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 804,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 804,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 52132,
+      "forks": 6044,
+      "url": "https://github.com/Niko1221/Strata",
+      "updated_at": "2026-12-05T21:13:44Z"
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "name": "Infisical / infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+499",
+      "trend_windows": {
+        "3d": {
+          "stars": 667,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 667,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 667,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 32043,
+      "forks": 2727,
+      "url": "https://github.com/Infisical/infisical",
+      "updated_at": "2026-12-06T03:32:09Z"
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "ChromeDevTools / chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "API"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+345",
+      "trend_windows": {
+        "3d": {
+          "stars": 659,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 659,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 659,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 61040,
+      "forks": 5046,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "updated_at": "2026-12-03T15:55:33Z"
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "name": "bitcoin / bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+307",
+      "trend_windows": {
+        "3d": {
+          "stars": 403,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 403,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 403,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 91336,
+      "forks": 39664,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "updated_at": "2026-12-05T17:00:09Z"
+    },
+    {
+      "full_name": "cursor/plugins",
+      "name": "cursor / plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+274",
+      "trend_windows": {
+        "3d": {
+          "stars": 832,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 832,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 832,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 21938,
+      "forks": 2764,
+      "url": "https://github.com/cursor/plugins",
+      "updated_at": "2026-12-05T22:25:54Z"
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "name": "unslothai / unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+181",
+      "trend_windows": {
+        "3d": {
+          "stars": 181,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 181,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 181,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 81277,
+      "forks": 7680,
+      "url": "https://github.com/unslothai/unsloth",
+      "updated_at": "2026-12-06T03:52:31Z"
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "name": "ggml-org / llama.cpp",
+      "description": "LLM inference in C/C++",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+173",
+      "trend_windows": {
+        "3d": {
+          "stars": 173,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 173,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 173,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 137690,
+      "forks": 26683,
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "updated_at": "2026-12-06T03:23:07Z"
+    }
+  ]
+}

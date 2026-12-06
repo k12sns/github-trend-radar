@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-05T04:14:30.515978+00:00",
+  "generated_at": "2026-12-06T03:53:24.906852+00:00",
   "items": [
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "name": "VoltAgent / awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Other",
+      "color": "#77736b",
+      "gained": "+1,600",
+      "trend_windows": {
+        "3d": {
+          "stars": 1600,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1600,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1600,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 134969,
+      "forks": 14840,
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "updated_at": "2026-12-02T21:06:00Z"
+    },
     {
       "full_name": "mattpocock/skills",
       "name": "mattpocock / skills",
@@ -13,98 +48,28 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+694",
+      "gained": "+1,125",
       "trend_windows": {
         "3d": {
-          "stars": 1437,
-          "observed": 2,
+          "stars": 2562,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 1437,
-          "observed": 2,
+          "stars": 2562,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 1437,
-          "observed": 2,
+          "stars": 2562,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 339671,
-      "forks": 28727,
+      "stars": 340597,
+      "forks": 28901,
       "url": "https://github.com/mattpocock/skills",
-      "updated_at": "2026-12-04T20:12:35Z"
-    },
-    {
-      "full_name": "andrewyng/openworker",
-      "name": "andrewyng / openworker",
-      "description": "Python 프로젝트입니다.",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+297",
-      "trend_windows": {
-        "3d": {
-          "stars": 588,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 588,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 588,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 20482,
-      "forks": 2963,
-      "url": "https://github.com/andrewyng/openworker",
-      "updated_at": "2026-12-04T06:07:15Z"
-    },
-    {
-      "full_name": "cursor/plugins",
-      "name": "cursor / plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Plugin"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+279",
-      "trend_windows": {
-        "3d": {
-          "stars": 558,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 558,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 558,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 21694,
-      "forks": 2640,
-      "url": "https://github.com/cursor/plugins",
-      "updated_at": "2026-12-05T00:36:25Z"
+      "updated_at": "2026-12-05T12:05:08Z"
     },
     {
       "full_name": "thesysdev/openui",
@@ -119,135 +84,64 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+231",
+      "gained": "+964",
       "trend_windows": {
         "3d": {
-          "stars": 453,
-          "observed": 2,
+          "stars": 1417,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 453,
-          "observed": 2,
+          "stars": 1417,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 453,
-          "observed": 2,
+          "stars": 1417,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 17326,
-      "forks": 1208,
+      "stars": 18355,
+      "forks": 1345,
       "url": "https://github.com/thesysdev/openui",
-      "updated_at": "2026-12-05T03:13:21Z"
+      "updated_at": "2026-12-05T23:37:17Z"
     },
     {
-      "full_name": "TauricResearch/TradingAgents",
-      "name": "TauricResearch / TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+215",
-      "trend_windows": {
-        "3d": {
-          "stars": 427,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 427,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 427,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 125212,
-      "forks": 23939,
-      "url": "https://github.com/TauricResearch/TradingAgents",
-      "updated_at": "2026-12-04T19:03:17Z"
-    },
-    {
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "name": "ChromeDevTools / chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Agent",
-        "API"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+158",
-      "trend_windows": {
-        "3d": {
-          "stars": 314,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 314,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 314,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 60660,
-      "forks": 4920,
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "updated_at": "2026-12-03T15:55:33Z"
-    },
-    {
-      "full_name": "ravindu644/Droidspaces-OSS",
-      "name": "ravindu644 / Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "full_name": "Niko1221/Strata",
+      "name": "Niko1221 / Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "domains": [
         "AI/ML",
         "UI/UX"
       ],
       "roles": [
-        "Framework"
+        "CLI"
       ],
-      "language": "Kotlin",
-      "color": "#77736b",
-      "gained": "+135",
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+804",
       "trend_windows": {
         "3d": {
-          "stars": 269,
-          "observed": 2,
+          "stars": 804,
+          "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 269,
-          "observed": 2,
+          "stars": 804,
+          "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 269,
-          "observed": 2,
+          "stars": 804,
+          "observed": 1,
           "days": 7
         }
       },
-      "stars": 3133,
-      "forks": 368,
-      "url": "https://github.com/ravindu644/Droidspaces-OSS",
-      "updated_at": "2026-12-04T09:21:24Z"
+      "stars": 52132,
+      "forks": 6044,
+      "url": "https://github.com/Niko1221/Strata",
+      "updated_at": "2026-12-05T21:13:44Z"
     },
     {
       "full_name": "Infisical/infisical",
@@ -262,28 +156,64 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+66",
+      "gained": "+499",
       "trend_windows": {
         "3d": {
-          "stars": 168,
-          "observed": 2,
+          "stars": 667,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 168,
-          "observed": 2,
+          "stars": 667,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 168,
-          "observed": 2,
+          "stars": 667,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 31439,
-      "forks": 2581,
+      "stars": 32043,
+      "forks": 2727,
       "url": "https://github.com/Infisical/infisical",
-      "updated_at": "2026-12-05T04:04:54Z"
+      "updated_at": "2026-12-06T03:32:09Z"
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "ChromeDevTools / chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "API"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+345",
+      "trend_windows": {
+        "3d": {
+          "stars": 659,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 659,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 659,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 61040,
+      "forks": 5046,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "updated_at": "2026-12-03T15:55:33Z"
     },
     {
       "full_name": "bitcoin/bitcoin",
@@ -297,63 +227,134 @@
       ],
       "language": "C++",
       "color": "#b23ad5",
-      "gained": "+49",
+      "gained": "+307",
       "trend_windows": {
         "3d": {
-          "stars": 96,
-          "observed": 2,
+          "stars": 403,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 96,
-          "observed": 2,
+          "stars": 403,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 96,
-          "observed": 2,
+          "stars": 403,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 91078,
-      "forks": 39542,
+      "stars": 91336,
+      "forks": 39664,
       "url": "https://github.com/bitcoin/bitcoin",
-      "updated_at": "2026-12-04T16:36:47Z"
+      "updated_at": "2026-12-05T17:00:09Z"
     },
     {
-      "full_name": "Universidade-Livre/ciencia-da-computacao",
-      "name": "Universidade-Livre / ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "full_name": "cursor/plugins",
+      "name": "cursor / plugins",
+      "description": "Cursor plugin specification and official plugins",
       "domains": [
         "Developer Tools"
       ],
       "roles": [
-        "Framework"
+        "Plugin"
       ],
-      "language": "Other",
-      "color": "#77736b",
-      "gained": "+59",
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+274",
       "trend_windows": {
         "3d": {
-          "stars": 117,
-          "observed": 2,
+          "stars": 832,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 117,
-          "observed": 2,
+          "stars": 832,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 117,
-          "observed": 2,
+          "stars": 832,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 21339,
-      "forks": 1746,
-      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "updated_at": "2026-05-20T23:56:38Z"
+      "stars": 21938,
+      "forks": 2764,
+      "url": "https://github.com/cursor/plugins",
+      "updated_at": "2026-12-05T22:25:54Z"
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "name": "unslothai / unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+181",
+      "trend_windows": {
+        "3d": {
+          "stars": 181,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 181,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 181,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 81277,
+      "forks": 7680,
+      "url": "https://github.com/unslothai/unsloth",
+      "updated_at": "2026-12-06T03:52:31Z"
+    },
+    {
+      "full_name": "ggml-org/llama.cpp",
+      "name": "ggml-org / llama.cpp",
+      "description": "LLM inference in C/C++",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+173",
+      "trend_windows": {
+        "3d": {
+          "stars": 173,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 173,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 173,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 137690,
+      "forks": 26683,
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "updated_at": "2026-12-06T03:23:07Z"
     }
   ]
 }
