@@ -1,360 +1,338 @@
 {
-  "generated_at": "2026-12-06T03:53:24.906852+00:00",
+  "generated_at": "2026-12-07T04:12:10.679566+00:00",
   "items": [
     {
-      "full_name": "VoltAgent/awesome-design-md",
-      "name": "VoltAgent / awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "domains": [
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "Other",
-      "color": "#77736b",
-      "gained": "+1,600",
-      "trend_windows": {
-        "3d": {
-          "stars": 1600,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1600,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1600,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 134969,
-      "forks": 14840,
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "updated_at": "2026-12-02T21:06:00Z"
-    },
-    {
-      "full_name": "mattpocock/skills",
-      "name": "mattpocock / skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "Shell",
-      "color": "#77736b",
-      "gained": "+1,125",
-      "trend_windows": {
-        "3d": {
-          "stars": 2562,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2562,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2562,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 340597,
-      "forks": 28901,
-      "url": "https://github.com/mattpocock/skills",
-      "updated_at": "2026-12-05T12:05:08Z"
-    },
-    {
-      "full_name": "thesysdev/openui",
-      "name": "thesysdev / openui",
-      "description": "The Open Standard for Generative UI",
+      "full_name": "RinDig/icm-architect",
+      "name": "RinDig / icm-architect",
+      "description": "에이전트 아키텍처를 폴더 구조로 설계하는 ICM 워크스페이스 구축 도구입니다. 프로세스나 아이디어를 구조화된 에이전트 작업공간으로 변환하거나 기존 폴더를 재구성합니다.",
       "domains": [
         "AI/ML",
-        "UI/UX"
+        "Developer Tools"
       ],
       "roles": [
-        "Agent"
+        "Plugin",
+        "Framework"
       ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+964",
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+2,723",
       "trend_windows": {
         "3d": {
-          "stars": 1417,
-          "observed": 3,
+          "stars": 2723,
+          "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 1417,
-          "observed": 3,
+          "stars": 2723,
+          "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 1417,
-          "observed": 3,
+          "stars": 2723,
+          "observed": 1,
           "days": 7
         }
       },
-      "stars": 18355,
-      "forks": 1345,
-      "url": "https://github.com/thesysdev/openui",
-      "updated_at": "2026-12-05T23:37:17Z"
+      "stars": 7505,
+      "forks": 666,
+      "url": "https://github.com/RinDig/icm-architect",
+      "updated_at": "2026-10-24T02:19:43Z"
     },
     {
       "full_name": "Niko1221/Strata",
       "name": "Niko1221 / Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description": "소비자 하드웨어에서 대형 AI 모델을 실행하는 추론 엔진입니다. Intel, AMD, Nvidia, Apple 하드웨어를 모두 지원하며 원클릭 설치가 가능합니다.",
       "domains": [
         "AI/ML",
-        "UI/UX"
+        "Infrastructure"
       ],
       "roles": [
+        "Runtime",
         "CLI"
       ],
       "language": "C++",
       "color": "#b23ad5",
-      "gained": "+804",
+      "gained": "+1,170",
       "trend_windows": {
         "3d": {
-          "stars": 804,
-          "observed": 1,
+          "stars": 1974,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 804,
-          "observed": 1,
+          "stars": 1974,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 804,
-          "observed": 1,
+          "stars": 1974,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 52132,
-      "forks": 6044,
+      "stars": 54411,
+      "forks": 6267,
       "url": "https://github.com/Niko1221/Strata",
       "updated_at": "2026-12-05T21:13:44Z"
     },
     {
+      "full_name": "thesysdev/openui",
+      "name": "thesysdev / openui",
+      "description": "생성형 UI를 위한 오픈 표준 프레임워크입니다. React, Vue, Svelte, Angular 런타임을 제공하며 스트리밍 방식으로 모델이 UI를 생성하도록 지원합니다.",
+      "domains": [
+        "UI/UX",
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework",
+        "SDK"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,056",
+      "trend_windows": {
+        "3d": {
+          "stars": 2251,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2473,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2473,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 19523,
+      "forks": 1452,
+      "url": "https://github.com/thesysdev/openui",
+      "updated_at": "2026-12-07T02:49:40Z"
+    },
+    {
       "full_name": "Infisical/infisical",
       "name": "Infisical / infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description": "시크릿, 인증서, 권한 접근, AI 에이전트 접근을 통합 관리하는 오픈소스 보안 인프라 플랫폼입니다. 버전 관리, 순환, 누출 방지 기능을 제공합니다.",
       "domains": [
-        "AI/ML",
-        "DevOps"
+        "Security",
+        "Infrastructure"
       ],
       "roles": [
-        "Agent"
+        "API",
+        "Automation"
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+499",
+      "gained": "+702",
       "trend_windows": {
         "3d": {
-          "stars": 667,
+          "stars": 1267,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 667,
-          "observed": 3,
+          "stars": 1369,
+          "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 667,
-          "observed": 3,
+          "stars": 1369,
+          "observed": 4,
           "days": 7
         }
       },
-      "stars": 32043,
-      "forks": 2727,
+      "stars": 32667,
+      "forks": 2816,
       "url": "https://github.com/Infisical/infisical",
-      "updated_at": "2026-12-06T03:32:09Z"
-    },
-    {
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "name": "ChromeDevTools / chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Agent",
-        "API"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+345",
-      "trend_windows": {
-        "3d": {
-          "stars": 659,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 659,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 659,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 61040,
-      "forks": 5046,
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "updated_at": "2026-12-03T15:55:33Z"
-    },
-    {
-      "full_name": "bitcoin/bitcoin",
-      "name": "bitcoin / bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "C++",
-      "color": "#b23ad5",
-      "gained": "+307",
-      "trend_windows": {
-        "3d": {
-          "stars": 403,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 403,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 403,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 91336,
-      "forks": 39664,
-      "url": "https://github.com/bitcoin/bitcoin",
-      "updated_at": "2026-12-05T17:00:09Z"
-    },
-    {
-      "full_name": "cursor/plugins",
-      "name": "cursor / plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Plugin"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+274",
-      "trend_windows": {
-        "3d": {
-          "stars": 832,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 832,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 832,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 21938,
-      "forks": 2764,
-      "url": "https://github.com/cursor/plugins",
-      "updated_at": "2026-12-05T22:25:54Z"
+      "updated_at": "2026-12-06T20:14:25Z"
     },
     {
       "full_name": "unslothai/unsloth",
       "name": "unslothai / unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "로컬에서 LLM과 디퓨전 모델을 실행하고 파인튜닝하는 데스크톱 앱입니다. GGUF, MLX, Qwen4, DeepSeek 등 다양한 모델 포맷과 하드웨어를 지원합니다.",
       "domains": [
         "AI/ML",
-        "UI/UX"
+        "Developer Tools"
       ],
       "roles": [
-        "Agent"
+        "Runtime",
+        "CLI"
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+181",
+      "gained": "+476",
       "trend_windows": {
         "3d": {
-          "stars": 181,
+          "stars": 657,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 657,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 657,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 81746,
+      "forks": 7748,
+      "url": "https://github.com/unslothai/unsloth",
+      "updated_at": "2026-12-07T04:10:26Z"
+    },
+    {
+      "full_name": "andrewyng/openworker",
+      "name": "andrewyng / openworker",
+      "description": "일상 업무를 위한 AI 데스크톱 앱과 에이전틱 앱 개발을 위한 Harness SDK를 제공합니다. 로컬/클라우드 모델 선택과 권한 제어 기능을 포함합니다.",
+      "domains": [
+        "AI/ML",
+        "Developer Tools"
+      ],
+      "roles": [
+        "SDK",
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+427",
+      "trend_windows": {
+        "3d": {
+          "stars": 1015,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1015,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1015,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 21508,
+      "forks": 3160,
+      "url": "https://github.com/andrewyng/openworker",
+      "updated_at": "2026-12-04T06:07:15Z"
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "ChromeDevTools / chrome-devtools-mcp",
+      "description": "코딩 에이전트가 Chrome DevTools를 통해 브라우저를 제어하고 검사할 수 있게 하는 MCP 서버입니다. 성능 분석, 디버깅, 자동화를 지원합니다.",
+      "domains": [
+        "Developer Tools",
+        "Web"
+      ],
+      "roles": [
+        "CLI",
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+405",
+      "trend_windows": {
+        "3d": {
+          "stars": 908,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1064,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1064,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 61415,
+      "forks": 5110,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "updated_at": "2026-12-03T15:55:33Z"
+    },
+    {
+      "full_name": "jundot/omlx",
+      "name": "jundot / omlx",
+      "description": "Apple Silicon에 최적화된 LLM 추론 서버입니다. 연속 배칭과 계층형 KV 캐싱으로 메뉴바에서 관리하며 Claude Code 등 도구와 연동됩니다.",
+      "domains": [
+        "AI/ML",
+        "Infrastructure"
+      ],
+      "roles": [
+        "Runtime",
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+306",
+      "trend_windows": {
+        "3d": {
+          "stars": 306,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 181,
+          "stars": 306,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 181,
+          "stars": 306,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 81277,
-      "forks": 7680,
-      "url": "https://github.com/unslothai/unsloth",
-      "updated_at": "2026-12-06T03:52:31Z"
+      "stars": 24809,
+      "forks": 2441,
+      "url": "https://github.com/jundot/omlx",
+      "updated_at": "2026-12-07T02:30:46Z"
     },
     {
-      "full_name": "ggml-org/llama.cpp",
-      "name": "ggml-org / llama.cpp",
-      "description": "LLM inference in C/C++",
+      "full_name": "jesdga95/basalt",
+      "name": "jesdga95 / basalt",
+      "description": "NVIDIA Blackwell GPU에 최적화된 로컬 LLM 추론 엔진입니다. MoE 모델의 전문가를 시스템 RAM에 오프로드하며 OpenAI/Anthropic API 호환 서버를 제공합니다.",
       "domains": [
-        "AI/ML"
+        "AI/ML",
+        "Infrastructure"
       ],
       "roles": [
-        "Framework"
+        "Runtime",
+        "API"
       ],
       "language": "C++",
       "color": "#b23ad5",
-      "gained": "+173",
+      "gained": "+304",
       "trend_windows": {
         "3d": {
-          "stars": 173,
+          "stars": 304,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 173,
+          "stars": 304,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 173,
+          "stars": 304,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 137690,
-      "forks": 26683,
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "updated_at": "2026-12-06T03:23:07Z"
+      "stars": 3526,
+      "forks": 644,
+      "url": "https://github.com/jesdga95/basalt",
+      "updated_at": "2026-12-07T04:09:40Z"
     }
   ]
 }
