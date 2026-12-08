@@ -1,0 +1,360 @@
+{
+  "generated_at": "2026-12-08T08:08:50.681680+00:00",
+  "items": [
+    {
+      "full_name": "Niko1221/Strata",
+      "name": "Niko1221 / Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+2,852",
+      "trend_windows": {
+        "3d": {
+          "stars": 4826,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4826,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4826,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 56893,
+      "forks": 6590,
+      "url": "https://github.com/Niko1221/Strata",
+      "updated_at": "2026-12-08T06:17:55Z"
+    },
+    {
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "name": "lukasz-madon / awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Other",
+      "color": "#77736b",
+      "gained": "+1,780",
+      "trend_windows": {
+        "3d": {
+          "stars": 1780,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1780,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1780,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 54776,
+      "forks": 5313,
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "updated_at": "2026-09-21T15:00:51Z"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "name": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,306",
+      "trend_windows": {
+        "3d": {
+          "stars": 3326,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3779,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3779,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 21002,
+      "forks": 1646,
+      "url": "https://github.com/thesysdev/openui",
+      "updated_at": "2026-12-08T07:56:04Z"
+    },
+    {
+      "full_name": "RinDig/icm-architect",
+      "name": "RinDig / icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,293",
+      "trend_windows": {
+        "3d": {
+          "stars": 4016,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4016,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4016,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 9346,
+      "forks": 878,
+      "url": "https://github.com/RinDig/icm-architect",
+      "updated_at": "2026-10-24T02:19:43Z"
+    },
+    {
+      "full_name": "magnitudedev/magnitude",
+      "name": "magnitudedev / magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,026",
+      "trend_windows": {
+        "3d": {
+          "stars": 1026,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1026,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1026,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 12205,
+      "forks": 1005,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "updated_at": "2026-12-08T06:46:17Z"
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "name": "tt-a1i / archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+712",
+      "trend_windows": {
+        "3d": {
+          "stars": 712,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 712,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 712,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 105891,
+      "forks": 7323,
+      "url": "https://github.com/tt-a1i/archify",
+      "updated_at": "2026-12-08T06:52:38Z"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+684",
+      "trend_windows": {
+        "3d": {
+          "stars": 684,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 684,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 684,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 8780,
+      "forks": 1768,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "updated_at": "2026-12-07T20:41:45Z"
+    },
+    {
+      "full_name": "Infisical/infisical",
+      "name": "Infisical / infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+582",
+      "trend_windows": {
+        "3d": {
+          "stars": 1783,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1951,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1951,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 33221,
+      "forks": 2946,
+      "url": "https://github.com/Infisical/infisical",
+      "updated_at": "2026-12-08T06:53:45Z"
+    },
+    {
+      "full_name": "bitcoin/bitcoin",
+      "name": "bitcoin / bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+573",
+      "trend_windows": {
+        "3d": {
+          "stars": 929,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 976,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 976,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 92151,
+      "forks": 39888,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "updated_at": "2026-12-07T20:34:08Z"
+    },
+    {
+      "full_name": "jesdga95/basalt",
+      "name": "jesdga95 / basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "C++",
+      "color": "#b23ad5",
+      "gained": "+523",
+      "trend_windows": {
+        "3d": {
+          "stars": 827,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 827,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 827,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 4257,
+      "forks": 822,
+      "url": "https://github.com/jesdga95/basalt",
+      "updated_at": "2026-12-08T06:11:25Z"
+    }
+  ]
+}
