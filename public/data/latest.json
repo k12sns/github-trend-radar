@@ -1,360 +1,338 @@
 {
-  "generated_at": "2026-12-08T08:08:50.681680+00:00",
+  "generated_at": "2026-12-09T07:37:56.142516+00:00",
   "items": [
-    {
-      "full_name": "Niko1221/Strata",
-      "name": "Niko1221 / Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "CLI"
-      ],
-      "language": "C++",
-      "color": "#b23ad5",
-      "gained": "+2,852",
-      "trend_windows": {
-        "3d": {
-          "stars": 4826,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 4826,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 4826,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 56893,
-      "forks": 6590,
-      "url": "https://github.com/Niko1221/Strata",
-      "updated_at": "2026-12-08T06:17:55Z"
-    },
-    {
-      "full_name": "lukasz-madon/awesome-remote-job",
-      "name": "lukasz-madon / awesome-remote-job",
-      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Other",
-      "color": "#77736b",
-      "gained": "+1,780",
-      "trend_windows": {
-        "3d": {
-          "stars": 1780,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1780,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1780,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 54776,
-      "forks": 5313,
-      "url": "https://github.com/lukasz-madon/awesome-remote-job",
-      "updated_at": "2026-09-21T15:00:51Z"
-    },
-    {
-      "full_name": "thesysdev/openui",
-      "name": "thesysdev / openui",
-      "description": "The Open Standard for Generative UI",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+1,306",
-      "trend_windows": {
-        "3d": {
-          "stars": 3326,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 3779,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 3779,
-          "observed": 5,
-          "days": 7
-        }
-      },
-      "stars": 21002,
-      "forks": 1646,
-      "url": "https://github.com/thesysdev/openui",
-      "updated_at": "2026-12-08T07:56:04Z"
-    },
     {
       "full_name": "RinDig/icm-architect",
       "name": "RinDig / icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "description": "에이전트 스킬로, 프로세스나 문제를 ICM 워크스페이스(폴더 구조 기반 아키텍처)로 설계하거나 기존 폴더를 재구성합니다. SKILL.md 포맷을 따르는 다양한 에이전트에서 동작합니다.",
       "domains": [
-        "UI/UX"
+        "AI/ML",
+        "Developer Tools"
       ],
       "roles": [
-        "Agent"
+        "Agent",
+        "Framework"
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,293",
+      "gained": "+1,709",
       "trend_windows": {
         "3d": {
-          "stars": 4016,
-          "observed": 2,
+          "stars": 5725,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4016,
-          "observed": 2,
+          "stars": 5725,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 4016,
-          "observed": 2,
+          "stars": 5725,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 9346,
-      "forks": 878,
+      "stars": 10249,
+      "forks": 983,
       "url": "https://github.com/RinDig/icm-architect",
       "updated_at": "2026-10-24T02:19:43Z"
     },
     {
       "full_name": "magnitudedev/magnitude",
       "name": "magnitudedev / magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description": "GPU, RAM, SSD에 모델을 분산해 일반 PC와 맥에서도 대형 모델을 실행하는 오픈소스 추론 엔진입니다. 다양한 하드웨어와 에이전트 도구를 지원합니다.",
       "domains": [
-        "AI/ML"
+        "AI/ML",
+        "Infrastructure"
       ],
       "roles": [
-        "Framework"
+        "Runtime",
+        "CLI"
       ],
       "language": "Rust",
       "color": "#4778d7",
-      "gained": "+1,026",
+      "gained": "+1,409",
       "trend_windows": {
         "3d": {
-          "stars": 1026,
-          "observed": 1,
+          "stars": 2435,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 1026,
-          "observed": 1,
+          "stars": 2435,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 1026,
-          "observed": 1,
+          "stars": 2435,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 12205,
-      "forks": 1005,
+      "stars": 13704,
+      "forks": 1155,
       "url": "https://github.com/magnitudedev/magnitude",
-      "updated_at": "2026-12-08T06:46:17Z"
+      "updated_at": "2026-12-09T07:20:08Z"
     },
     {
-      "full_name": "tt-a1i/archify",
-      "name": "tt-a1i / archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "full_name": "thesysdev/openui",
+      "name": "thesysdev / openui",
+      "description": "프레임워크에 구애받지 않는 생성형 UI 표준으로, 스트리밍 중심 언어(OpenUI Lang)와 다중 런타임(React, Vue, Svelte 등)을 제공합니다.",
       "domains": [
-        "AI/ML",
+        "Web",
         "UI/UX"
       ],
       "roles": [
-        "Agent",
-        "Plugin"
+        "Framework",
+        "SDK"
       ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+712",
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,187",
       "trend_windows": {
         "3d": {
-          "stars": 712,
-          "observed": 1,
+          "stars": 3549,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 712,
-          "observed": 1,
+          "stars": 4744,
+          "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 712,
-          "observed": 1,
+          "stars": 4966,
+          "observed": 6,
           "days": 7
         }
       },
-      "stars": 105891,
-      "forks": 7323,
-      "url": "https://github.com/tt-a1i/archify",
-      "updated_at": "2026-12-08T06:52:38Z"
+      "stars": 21784,
+      "forks": 1704,
+      "url": "https://github.com/thesysdev/openui",
+      "updated_at": "2026-12-08T21:43:00Z"
     },
     {
       "full_name": "BitterSecurity/Decepticon",
       "name": "BitterSecurity / Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "description": "레드팀을 위한 자율 해킹 에이전트로, 도커 기반 로컬 서비스와 CLI를 제공하며 Rust로 포팅 중입니다.",
       "domains": [
+        "Security",
         "AI/ML"
       ],
       "roles": [
-        "Agent"
+        "Agent",
+        "CLI"
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+684",
+      "gained": "+714",
       "trend_windows": {
         "3d": {
-          "stars": 684,
-          "observed": 1,
+          "stars": 1398,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 684,
-          "observed": 1,
+          "stars": 1398,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 684,
-          "observed": 1,
+          "stars": 1398,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 8780,
-      "forks": 1768,
+      "stars": 9373,
+      "forks": 1848,
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "updated_at": "2026-12-07T20:41:45Z"
-    },
-    {
-      "full_name": "Infisical/infisical",
-      "name": "Infisical / infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "domains": [
-        "AI/ML",
-        "DevOps"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+582",
-      "trend_windows": {
-        "3d": {
-          "stars": 1783,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1951,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1951,
-          "observed": 5,
-          "days": 7
-        }
-      },
-      "stars": 33221,
-      "forks": 2946,
-      "url": "https://github.com/Infisical/infisical",
-      "updated_at": "2026-12-08T06:53:45Z"
-    },
-    {
-      "full_name": "bitcoin/bitcoin",
-      "name": "bitcoin / bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "C++",
-      "color": "#b23ad5",
-      "gained": "+573",
-      "trend_windows": {
-        "3d": {
-          "stars": 929,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 976,
-          "observed": 4,
-          "days": 5
-        },
-        "7d": {
-          "stars": 976,
-          "observed": 4,
-          "days": 7
-        }
-      },
-      "stars": 92151,
-      "forks": 39888,
-      "url": "https://github.com/bitcoin/bitcoin",
-      "updated_at": "2026-12-07T20:34:08Z"
+      "updated_at": "2026-12-09T07:36:23Z"
     },
     {
       "full_name": "jesdga95/basalt",
       "name": "jesdga95 / basalt",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description": "엔비디아 블랙웰 GPU에 최적화된 로컬 LLM 추론 엔진으로, MoE 전문가를 시스템 RAM에 오프로드하고 OpenAI/Anthropic API를 제공합니다.",
       "domains": [
-        "Developer Tools"
+        "AI/ML",
+        "Infrastructure"
       ],
       "roles": [
-        "Framework"
+        "Runtime",
+        "CLI"
       ],
       "language": "C++",
       "color": "#b23ad5",
-      "gained": "+523",
+      "gained": "+618",
       "trend_windows": {
         "3d": {
-          "stars": 827,
-          "observed": 2,
+          "stars": 1445,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 827,
-          "observed": 2,
+          "stars": 1445,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 827,
-          "observed": 2,
+          "stars": 1445,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 4257,
-      "forks": 822,
+      "stars": 4759,
+      "forks": 941,
       "url": "https://github.com/jesdga95/basalt",
-      "updated_at": "2026-12-08T06:11:25Z"
+      "updated_at": "2026-12-09T07:23:47Z"
+    },
+    {
+      "full_name": "jackwener/OpenCLI",
+      "name": "jackwener / OpenCLI",
+      "description": "로그인된 크롬을 통해 웹사이트를 CLI로 변환하고 AI 에이전트가 브라우저 자동화를 수행하게 하는 범용 브라우저 자동화 도구입니다.",
+      "domains": [
+        "Developer Tools",
+        "Web"
+      ],
+      "roles": [
+        "CLI",
+        "Automation"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+575",
+      "trend_windows": {
+        "3d": {
+          "stars": 575,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 575,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 575,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 32927,
+      "forks": 3305,
+      "url": "https://github.com/jackwener/OpenCLI",
+      "updated_at": "2026-12-08T06:47:40Z"
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "name": "unslothai / unsloth",
+      "description": "LLM과 디퓨전 모델을 로컬에서 실행하고 파인튜닝하는 데스크톱 앱으로, GGUF, MLX, 다양한 최신 모델과 멀티 GPU를 지원합니다.",
+      "domains": [
+        "AI/ML",
+        "Developer Tools"
+      ],
+      "roles": [
+        "Runtime",
+        "Editor"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+465",
+      "trend_windows": {
+        "3d": {
+          "stars": 1122,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1122,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1122,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 82630,
+      "forks": 7952,
+      "url": "https://github.com/unslothai/unsloth",
+      "updated_at": "2026-12-09T07:37:35Z"
+    },
+    {
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "ChromeDevTools / chrome-devtools-mcp",
+      "description": "코딩 에이전트가 라이브 크롬 브라우저를 제어하고 검사할 수 있게 하는 MCP 서버이자 CLI로, 퍼포먼스 분석과 디버깅을 지원합니다.",
+      "domains": [
+        "Developer Tools",
+        "Web"
+      ],
+      "roles": [
+        "Plugin",
+        "CLI"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+398",
+      "trend_windows": {
+        "3d": {
+          "stars": 1148,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1462,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1462,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 62441,
+      "forks": 5269,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "updated_at": "2026-12-09T07:08:54Z"
+    },
+    {
+      "full_name": "ruvnet/ruflo",
+      "name": "ruvnet / ruflo",
+      "description": "클로드 코드와 코덱스를 위한 에이전트 메타 하네스로, 다중 에이전트 스웜 배포, 자율 워크플로 조정, 적응형 메모리와 벡터 RAG 통합을 제공합니다.",
+      "domains": [
+        "AI/ML",
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "Framework"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+129",
+      "trend_windows": {
+        "3d": {
+          "stars": 129,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 129,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 129,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 83542,
+      "forks": 9871,
+      "url": "https://github.com/ruvnet/ruflo",
+      "updated_at": "2026-12-09T07:28:43Z"
     }
   ]
 }
