@@ -1,338 +1,360 @@
 {
-  "generated_at": "2026-12-09T07:37:56.142516+00:00",
+  "generated_at": "2026-12-10T11:14:03.855284+00:00",
   "items": [
-    {
-      "full_name": "RinDig/icm-architect",
-      "name": "RinDig / icm-architect",
-      "description": "에이전트 스킬로, 프로세스나 문제를 ICM 워크스페이스(폴더 구조 기반 아키텍처)로 설계하거나 기존 폴더를 재구성합니다. SKILL.md 포맷을 따르는 다양한 에이전트에서 동작합니다.",
-      "domains": [
-        "AI/ML",
-        "Developer Tools"
-      ],
-      "roles": [
-        "Agent",
-        "Framework"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+1,709",
-      "trend_windows": {
-        "3d": {
-          "stars": 5725,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 5725,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 5725,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 10249,
-      "forks": 983,
-      "url": "https://github.com/RinDig/icm-architect",
-      "updated_at": "2026-10-24T02:19:43Z"
-    },
     {
       "full_name": "magnitudedev/magnitude",
       "name": "magnitudedev / magnitude",
-      "description": "GPU, RAM, SSD에 모델을 분산해 일반 PC와 맥에서도 대형 모델을 실행하는 오픈소스 추론 엔진입니다. 다양한 하드웨어와 에이전트 도구를 지원합니다.",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "domains": [
-        "AI/ML",
-        "Infrastructure"
+        "AI/ML"
       ],
       "roles": [
-        "Runtime",
-        "CLI"
+        "Framework"
       ],
       "language": "Rust",
       "color": "#4778d7",
-      "gained": "+1,409",
+      "gained": "+1,598",
       "trend_windows": {
         "3d": {
-          "stars": 2435,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2435,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2435,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 13704,
-      "forks": 1155,
-      "url": "https://github.com/magnitudedev/magnitude",
-      "updated_at": "2026-12-09T07:20:08Z"
-    },
-    {
-      "full_name": "thesysdev/openui",
-      "name": "thesysdev / openui",
-      "description": "프레임워크에 구애받지 않는 생성형 UI 표준으로, 스트리밍 중심 언어(OpenUI Lang)와 다중 런타임(React, Vue, Svelte 등)을 제공합니다.",
-      "domains": [
-        "Web",
-        "UI/UX"
-      ],
-      "roles": [
-        "Framework",
-        "SDK"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+1,187",
-      "trend_windows": {
-        "3d": {
-          "stars": 3549,
+          "stars": 4033,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4744,
-          "observed": 5,
+          "stars": 4033,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 4966,
-          "observed": 6,
+          "stars": 4033,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 21784,
-      "forks": 1704,
-      "url": "https://github.com/thesysdev/openui",
-      "updated_at": "2026-12-08T21:43:00Z"
+      "stars": 15653,
+      "forks": 1294,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "updated_at": "2026-12-10T08:00:23Z"
     },
     {
-      "full_name": "BitterSecurity/Decepticon",
-      "name": "BitterSecurity / Decepticon",
-      "description": "레드팀을 위한 자율 해킹 에이전트로, 도커 기반 로컬 서비스와 CLI를 제공하며 Rust로 포팅 중입니다.",
+      "full_name": "hindsightai/hindsight",
+      "name": "hindsightai / hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
       "domains": [
-        "Security",
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,573",
+      "trend_windows": {
+        "3d": {
+          "stars": 1573,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1573,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1573,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 68999,
+      "forks": 8295,
+      "url": "https://github.com/hindsightai/hindsight",
+      "updated_at": "2026-12-10T10:57:19Z"
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "name": "zed-industries / gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+918",
+      "trend_windows": {
+        "3d": {
+          "stars": 918,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 918,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 918,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 3963,
+      "forks": 94,
+      "url": "https://github.com/zed-industries/gpui",
+      "updated_at": "2026-12-10T11:08:30Z"
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "name": "PurpleDoubleD / locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+504",
+      "trend_windows": {
+        "3d": {
+          "stars": 504,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 504,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 504,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 6798,
+      "forks": 981,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "updated_at": "2026-12-09T01:36:09Z"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "name": "NousResearch / hermes-agent",
+      "description": "The agent that grows with you",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+376",
+      "trend_windows": {
+        "3d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 269846,
+      "forks": 61618,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "updated_at": "2026-12-10T11:13:20Z"
+    },
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "name": "XiaomingX / ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "CSS",
+      "color": "#77736b",
+      "gained": "+232",
+      "trend_windows": {
+        "3d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 10459,
+      "forks": 954,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "updated_at": "2026-12-09T07:46:57Z"
+    },
+    {
+      "full_name": "elastic/elasticsearch",
+      "name": "elastic / elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Java",
+      "color": "#77736b",
+      "gained": "+202",
+      "trend_windows": {
+        "3d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 79331,
+      "forks": 26192,
+      "url": "https://github.com/elastic/elasticsearch",
+      "updated_at": "2026-12-10T11:14:11Z"
+    },
+    {
+      "full_name": "MiniMax-AI/minimax-code",
+      "name": "MiniMax-AI / minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+200",
+      "trend_windows": {
+        "3d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 2781,
+      "forks": 348,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "updated_at": "2026-12-10T10:05:54Z"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "name": "mksglu / context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Ze",
+      "domains": [
+        "Database"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+114",
+      "trend_windows": {
+        "3d": {
+          "stars": 114,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 114,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 114,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 35633,
+      "forks": 2448,
+      "url": "https://github.com/mksglu/context-mode",
+      "updated_at": "2026-12-10T10:42:27Z"
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "name": "koala73 / worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "domains": [
         "AI/ML"
       ],
       "roles": [
         "Agent",
-        "CLI"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+714",
-      "trend_windows": {
-        "3d": {
-          "stars": 1398,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1398,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1398,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 9373,
-      "forks": 1848,
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "updated_at": "2026-12-09T07:36:23Z"
-    },
-    {
-      "full_name": "jesdga95/basalt",
-      "name": "jesdga95 / basalt",
-      "description": "엔비디아 블랙웰 GPU에 최적화된 로컬 LLM 추론 엔진으로, MoE 전문가를 시스템 RAM에 오프로드하고 OpenAI/Anthropic API를 제공합니다.",
-      "domains": [
-        "AI/ML",
-        "Infrastructure"
-      ],
-      "roles": [
-        "Runtime",
-        "CLI"
-      ],
-      "language": "C++",
-      "color": "#b23ad5",
-      "gained": "+618",
-      "trend_windows": {
-        "3d": {
-          "stars": 1445,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1445,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1445,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 4759,
-      "forks": 941,
-      "url": "https://github.com/jesdga95/basalt",
-      "updated_at": "2026-12-09T07:23:47Z"
-    },
-    {
-      "full_name": "jackwener/OpenCLI",
-      "name": "jackwener / OpenCLI",
-      "description": "로그인된 크롬을 통해 웹사이트를 CLI로 변환하고 AI 에이전트가 브라우저 자동화를 수행하게 하는 범용 브라우저 자동화 도구입니다.",
-      "domains": [
-        "Developer Tools",
-        "Web"
-      ],
-      "roles": [
-        "CLI",
-        "Automation"
-      ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+575",
-      "trend_windows": {
-        "3d": {
-          "stars": 575,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 575,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 575,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 32927,
-      "forks": 3305,
-      "url": "https://github.com/jackwener/OpenCLI",
-      "updated_at": "2026-12-08T06:47:40Z"
-    },
-    {
-      "full_name": "unslothai/unsloth",
-      "name": "unslothai / unsloth",
-      "description": "LLM과 디퓨전 모델을 로컬에서 실행하고 파인튜닝하는 데스크톱 앱으로, GGUF, MLX, 다양한 최신 모델과 멀티 GPU를 지원합니다.",
-      "domains": [
-        "AI/ML",
-        "Developer Tools"
-      ],
-      "roles": [
-        "Runtime",
-        "Editor"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+465",
-      "trend_windows": {
-        "3d": {
-          "stars": 1122,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1122,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1122,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 82630,
-      "forks": 7952,
-      "url": "https://github.com/unslothai/unsloth",
-      "updated_at": "2026-12-09T07:37:35Z"
-    },
-    {
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "name": "ChromeDevTools / chrome-devtools-mcp",
-      "description": "코딩 에이전트가 라이브 크롬 브라우저를 제어하고 검사할 수 있게 하는 MCP 서버이자 CLI로, 퍼포먼스 분석과 디버깅을 지원합니다.",
-      "domains": [
-        "Developer Tools",
-        "Web"
-      ],
-      "roles": [
-        "Plugin",
-        "CLI"
+        "Plugin"
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+398",
+      "gained": "+104",
       "trend_windows": {
         "3d": {
-          "stars": 1148,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1462,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1462,
-          "observed": 5,
-          "days": 7
-        }
-      },
-      "stars": 62441,
-      "forks": 5269,
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "updated_at": "2026-12-09T07:08:54Z"
-    },
-    {
-      "full_name": "ruvnet/ruflo",
-      "name": "ruvnet / ruflo",
-      "description": "클로드 코드와 코덱스를 위한 에이전트 메타 하네스로, 다중 에이전트 스웜 배포, 자율 워크플로 조정, 적응형 메모리와 벡터 RAG 통합을 제공합니다.",
-      "domains": [
-        "AI/ML",
-        "Developer Tools"
-      ],
-      "roles": [
-        "Agent",
-        "Framework"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+129",
-      "trend_windows": {
-        "3d": {
-          "stars": 129,
+          "stars": 104,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 129,
+          "stars": 104,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 129,
+          "stars": 104,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 83542,
-      "forks": 9871,
-      "url": "https://github.com/ruvnet/ruflo",
-      "updated_at": "2026-12-09T07:28:43Z"
+      "stars": 91953,
+      "forks": 14407,
+      "url": "https://github.com/koala73/worldmonitor",
+      "updated_at": "2026-12-10T11:11:17Z"
     }
   ]
 }

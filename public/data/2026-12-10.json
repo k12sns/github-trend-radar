@@ -1,0 +1,360 @@
+{
+  "generated_at": "2026-12-10T11:14:03.855284+00:00",
+  "items": [
+    {
+      "full_name": "magnitudedev/magnitude",
+      "name": "magnitudedev / magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,598",
+      "trend_windows": {
+        "3d": {
+          "stars": 4033,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4033,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4033,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 15653,
+      "forks": 1294,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "updated_at": "2026-12-10T08:00:23Z"
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "name": "hindsightai / hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,573",
+      "trend_windows": {
+        "3d": {
+          "stars": 1573,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1573,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1573,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 68999,
+      "forks": 8295,
+      "url": "https://github.com/hindsightai/hindsight",
+      "updated_at": "2026-12-10T10:57:19Z"
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "name": "zed-industries / gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+918",
+      "trend_windows": {
+        "3d": {
+          "stars": 918,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 918,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 918,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 3963,
+      "forks": 94,
+      "url": "https://github.com/zed-industries/gpui",
+      "updated_at": "2026-12-10T11:08:30Z"
+    },
+    {
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "name": "PurpleDoubleD / locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+504",
+      "trend_windows": {
+        "3d": {
+          "stars": 504,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 504,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 504,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 6798,
+      "forks": 981,
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "updated_at": "2026-12-09T01:36:09Z"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "name": "NousResearch / hermes-agent",
+      "description": "The agent that grows with you",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+376",
+      "trend_windows": {
+        "3d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 269846,
+      "forks": 61618,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "updated_at": "2026-12-10T11:13:20Z"
+    },
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "name": "XiaomingX / ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "CSS",
+      "color": "#77736b",
+      "gained": "+232",
+      "trend_windows": {
+        "3d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 10459,
+      "forks": 954,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "updated_at": "2026-12-09T07:46:57Z"
+    },
+    {
+      "full_name": "elastic/elasticsearch",
+      "name": "elastic / elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Java",
+      "color": "#77736b",
+      "gained": "+202",
+      "trend_windows": {
+        "3d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 79331,
+      "forks": 26192,
+      "url": "https://github.com/elastic/elasticsearch",
+      "updated_at": "2026-12-10T11:14:11Z"
+    },
+    {
+      "full_name": "MiniMax-AI/minimax-code",
+      "name": "MiniMax-AI / minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+200",
+      "trend_windows": {
+        "3d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 2781,
+      "forks": 348,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "updated_at": "2026-12-10T10:05:54Z"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "name": "mksglu / context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Ze",
+      "domains": [
+        "Database"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+114",
+      "trend_windows": {
+        "3d": {
+          "stars": 114,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 114,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 114,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 35633,
+      "forks": 2448,
+      "url": "https://github.com/mksglu/context-mode",
+      "updated_at": "2026-12-10T10:42:27Z"
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "name": "koala73 / worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+104",
+      "trend_windows": {
+        "3d": {
+          "stars": 104,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 104,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 104,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 91953,
+      "forks": 14407,
+      "url": "https://github.com/koala73/worldmonitor",
+      "updated_at": "2026-12-10T11:11:17Z"
+    }
+  ]
+}
