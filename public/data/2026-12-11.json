@@ -1,0 +1,362 @@
+{
+  "generated_at": "2026-12-11T11:59:18.896544+00:00",
+  "items": [
+    {
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "name": "XiaomingX / ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "CSS",
+      "color": "#77736b",
+      "gained": "+1,312",
+      "trend_windows": {
+        "3d": {
+          "stars": 1544,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1544,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1544,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 11786,
+      "forks": 1081,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "updated_at": "2026-12-10T11:23:24Z"
+    },
+    {
+      "full_name": "hindsightai/hindsight",
+      "name": "hindsightai / hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,288",
+      "trend_windows": {
+        "3d": {
+          "stars": 2861,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2861,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2861,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 70219,
+      "forks": 8553,
+      "url": "https://github.com/hindsightai/hindsight",
+      "updated_at": "2026-12-11T00:56:00Z"
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "name": "zed-industries / gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,078",
+      "trend_windows": {
+        "3d": {
+          "stars": 1996,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1996,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1996,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 5054,
+      "forks": 191,
+      "url": "https://github.com/zed-industries/gpui",
+      "updated_at": "2026-12-11T11:40:13Z"
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "name": "koala73 / worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+673",
+      "trend_windows": {
+        "3d": {
+          "stars": 777,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 777,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 777,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 92636,
+      "forks": 14517,
+      "url": "https://github.com/koala73/worldmonitor",
+      "updated_at": "2026-12-11T11:41:24Z"
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "name": "DietrichGebert / ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+645",
+      "trend_windows": {
+        "3d": {
+          "stars": 645,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 645,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 645,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 208836,
+      "forks": 12135,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "updated_at": "2026-12-11T01:04:04Z"
+    },
+    {
+      "full_name": "xtool-org/xtool",
+      "name": "xtool-org / xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "domains": [
+        "UI/UX",
+        "DevOps"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Swift",
+      "color": "#77736b",
+      "gained": "+531",
+      "trend_windows": {
+        "3d": {
+          "stars": 531,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 531,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 531,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 17186,
+      "forks": 1124,
+      "url": "https://github.com/xtool-org/xtool",
+      "updated_at": "2026-12-08T13:45:15Z"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "name": "mksglu / context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Ze",
+      "domains": [
+        "Database"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+469",
+      "trend_windows": {
+        "3d": {
+          "stars": 583,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 583,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 583,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 36136,
+      "forks": 2461,
+      "url": "https://github.com/mksglu/context-mode",
+      "updated_at": "2026-12-11T03:32:43Z"
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "name": "cloudflare / security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "domains": [
+        "DevOps"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+453",
+      "trend_windows": {
+        "3d": {
+          "stars": 453,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 453,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 453,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 84430,
+      "forks": 5789,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "updated_at": "2026-12-09T20:51:48Z"
+    },
+    {
+      "full_name": "MiniMax-AI/minimax-code",
+      "name": "MiniMax-AI / minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+413",
+      "trend_windows": {
+        "3d": {
+          "stars": 613,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 613,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 613,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 3197,
+      "forks": 434,
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "updated_at": "2026-12-10T10:05:54Z"
+    },
+    {
+      "full_name": "forcedotcom/sf-skills",
+      "name": "forcedotcom / sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+213",
+      "trend_windows": {
+        "3d": {
+          "stars": 213,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 213,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 213,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 1439,
+      "forks": 491,
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "updated_at": "2026-12-11T09:25:39Z"
+    }
+  ]
+}
