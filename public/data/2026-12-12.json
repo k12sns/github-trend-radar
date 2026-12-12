@@ -1,0 +1,360 @@
+{
+  "generated_at": "2026-12-12T12:17:11.797478+00:00",
+  "items": [
+    {
+      "full_name": "twobirdsfly/Hentai-Park",
+      "name": "twobirdsfly / Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privac",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,638",
+      "trend_windows": {
+        "3d": {
+          "stars": 1638,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1638,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1638,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 9033,
+      "forks": 942,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "updated_at": "2026-12-12T08:09:19Z"
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "name": "BaaRai / ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+1,501",
+      "trend_windows": {
+        "3d": {
+          "stars": 1501,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1501,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1501,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 38531,
+      "forks": 13935,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "updated_at": "2026-12-12T07:49:11Z"
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "name": "cloudflare / security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "domains": [
+        "DevOps"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+1,418",
+      "trend_windows": {
+        "3d": {
+          "stars": 1871,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1871,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1871,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 85831,
+      "forks": 5966,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "updated_at": "2026-12-09T20:51:48Z"
+    },
+    {
+      "full_name": "mksglu/context-mode",
+      "name": "mksglu / context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Ze",
+      "domains": [
+        "Database"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+1,273",
+      "trend_windows": {
+        "3d": {
+          "stars": 1856,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1856,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1856,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 37389,
+      "forks": 2513,
+      "url": "https://github.com/mksglu/context-mode",
+      "updated_at": "2026-12-12T03:31:22Z"
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "name": "DietrichGebert / ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+1,110",
+      "trend_windows": {
+        "3d": {
+          "stars": 1755,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1755,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1755,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 209943,
+      "forks": 12314,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "updated_at": "2026-12-12T04:18:38Z"
+    },
+    {
+      "full_name": "zed-industries/gpui",
+      "name": "zed-industries / gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+648",
+      "trend_windows": {
+        "3d": {
+          "stars": 2644,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2644,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2644,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 5688,
+      "forks": 332,
+      "url": "https://github.com/zed-industries/gpui",
+      "updated_at": "2026-12-12T12:12:48Z"
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "name": "koala73 / worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+608",
+      "trend_windows": {
+        "3d": {
+          "stars": 1385,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1385,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1385,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 93211,
+      "forks": 14665,
+      "url": "https://github.com/koala73/worldmonitor",
+      "updated_at": "2026-12-12T12:16:29Z"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "name": "NousResearch / hermes-agent",
+      "description": "The agent that grows with you",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+336",
+      "trend_windows": {
+        "3d": {
+          "stars": 712,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 712,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 712,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 270839,
+      "forks": 61908,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "updated_at": "2026-12-12T12:16:11Z"
+    },
+    {
+      "full_name": "weave-os/router",
+      "name": "weave-os / router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+293",
+      "trend_windows": {
+        "3d": {
+          "stars": 293,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 293,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 293,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 6139,
+      "forks": 314,
+      "url": "https://github.com/weave-os/router",
+      "updated_at": "2026-12-12T07:30:13Z"
+    },
+    {
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "name": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+      "description": "Lua 프로젝트입니다.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Lua",
+      "color": "#77736b",
+      "gained": "+108",
+      "trend_windows": {
+        "3d": {
+          "stars": 108,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 108,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 108,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 2141,
+      "forks": 665,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "updated_at": "2026-12-12T09:01:40Z"
+    }
+  ]
+}

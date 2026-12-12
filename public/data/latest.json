@@ -1,220 +1,111 @@
 {
-  "generated_at": "2026-12-11T11:59:18.896544+00:00",
+  "generated_at": "2026-12-12T12:17:11.797478+00:00",
   "items": [
     {
-      "full_name": "XiaomingX/ai-money-maker-handbook",
-      "name": "XiaomingX / ai-money-maker-handbook",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "name": "twobirdsfly / Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privac",
       "domains": [
-        "AI/ML",
-        "UI/UX"
+        "AI/ML"
       ],
       "roles": [
-        "Framework"
+        "CLI"
       ],
-      "language": "CSS",
-      "color": "#77736b",
-      "gained": "+1,312",
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,638",
       "trend_windows": {
         "3d": {
-          "stars": 1544,
-          "observed": 2,
+          "stars": 1638,
+          "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 1544,
-          "observed": 2,
+          "stars": 1638,
+          "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 1544,
-          "observed": 2,
+          "stars": 1638,
+          "observed": 1,
           "days": 7
         }
       },
-      "stars": 11786,
-      "forks": 1081,
-      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
-      "updated_at": "2026-12-10T11:23:24Z"
+      "stars": 9033,
+      "forks": 942,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "updated_at": "2026-12-12T08:09:19Z"
     },
     {
-      "full_name": "hindsightai/hindsight",
-      "name": "hindsightai / hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
+      "full_name": "BaaRai/ARTEX",
+      "name": "BaaRai / ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "domains": [
-        "AI/ML"
+        "AI/ML",
+        "UI/UX"
       ],
       "roles": [
         "Agent"
       ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+1,288",
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+1,501",
       "trend_windows": {
         "3d": {
-          "stars": 2861,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2861,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2861,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 70219,
-      "forks": 8553,
-      "url": "https://github.com/hindsightai/hindsight",
-      "updated_at": "2026-12-11T00:56:00Z"
-    },
-    {
-      "full_name": "zed-industries/gpui",
-      "name": "zed-industries / gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Rust",
-      "color": "#4778d7",
-      "gained": "+1,078",
-      "trend_windows": {
-        "3d": {
-          "stars": 1996,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1996,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1996,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 5054,
-      "forks": 191,
-      "url": "https://github.com/zed-industries/gpui",
-      "updated_at": "2026-12-11T11:40:13Z"
-    },
-    {
-      "full_name": "koala73/worldmonitor",
-      "name": "koala73 / worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent",
-        "Plugin"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+673",
-      "trend_windows": {
-        "3d": {
-          "stars": 777,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 777,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 777,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 92636,
-      "forks": 14517,
-      "url": "https://github.com/koala73/worldmonitor",
-      "updated_at": "2026-12-11T11:41:24Z"
-    },
-    {
-      "full_name": "DietrichGebert/ponytail",
-      "name": "DietrichGebert / ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent",
-        "Plugin"
-      ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+645",
-      "trend_windows": {
-        "3d": {
-          "stars": 645,
+          "stars": 1501,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 645,
+          "stars": 1501,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 645,
+          "stars": 1501,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 208836,
-      "forks": 12135,
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "updated_at": "2026-12-11T01:04:04Z"
+      "stars": 38531,
+      "forks": 13935,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "updated_at": "2026-12-12T07:49:11Z"
     },
     {
-      "full_name": "xtool-org/xtool",
-      "name": "xtool-org / xtool",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "full_name": "cloudflare/security-audit-skill",
+      "name": "cloudflare / security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "domains": [
-        "UI/UX",
         "DevOps"
       ],
       "roles": [
-        "Framework"
+        "Agent"
       ],
-      "language": "Swift",
-      "color": "#77736b",
-      "gained": "+531",
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+1,418",
       "trend_windows": {
         "3d": {
-          "stars": 531,
-          "observed": 1,
+          "stars": 1871,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 531,
-          "observed": 1,
+          "stars": 1871,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 531,
-          "observed": 1,
+          "stars": 1871,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 17186,
-      "forks": 1124,
-      "url": "https://github.com/xtool-org/xtool",
-      "updated_at": "2026-12-08T13:45:15Z"
+      "stars": 85831,
+      "forks": 5966,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "updated_at": "2026-12-09T20:51:48Z"
     },
     {
       "full_name": "mksglu/context-mode",
@@ -229,134 +120,241 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+469",
+      "gained": "+1,273",
       "trend_windows": {
         "3d": {
-          "stars": 583,
-          "observed": 2,
+          "stars": 1856,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 583,
-          "observed": 2,
+          "stars": 1856,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 583,
-          "observed": 2,
+          "stars": 1856,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 36136,
-      "forks": 2461,
+      "stars": 37389,
+      "forks": 2513,
       "url": "https://github.com/mksglu/context-mode",
-      "updated_at": "2026-12-11T03:32:43Z"
+      "updated_at": "2026-12-12T03:31:22Z"
     },
     {
-      "full_name": "cloudflare/security-audit-skill",
-      "name": "cloudflare / security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "full_name": "DietrichGebert/ponytail",
+      "name": "DietrichGebert / ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "domains": [
-        "DevOps"
+        "AI/ML"
       ],
       "roles": [
-        "Agent"
+        "Agent",
+        "Plugin"
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+453",
+      "gained": "+1,110",
       "trend_windows": {
         "3d": {
-          "stars": 453,
-          "observed": 1,
+          "stars": 1755,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 453,
-          "observed": 1,
+          "stars": 1755,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 453,
-          "observed": 1,
+          "stars": 1755,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 84430,
-      "forks": 5789,
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "updated_at": "2026-12-09T20:51:48Z"
+      "stars": 209943,
+      "forks": 12314,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "updated_at": "2026-12-12T04:18:38Z"
     },
     {
-      "full_name": "MiniMax-AI/minimax-code",
-      "name": "MiniMax-AI / minimax-code",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "full_name": "zed-industries/gpui",
+      "name": "zed-industries / gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+648",
+      "trend_windows": {
+        "3d": {
+          "stars": 2644,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2644,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2644,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 5688,
+      "forks": 332,
+      "url": "https://github.com/zed-industries/gpui",
+      "updated_at": "2026-12-12T12:12:48Z"
+    },
+    {
+      "full_name": "koala73/worldmonitor",
+      "name": "koala73 / worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+608",
+      "trend_windows": {
+        "3d": {
+          "stars": 1385,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1385,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1385,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 93211,
+      "forks": 14665,
+      "url": "https://github.com/koala73/worldmonitor",
+      "updated_at": "2026-12-12T12:16:29Z"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "name": "NousResearch / hermes-agent",
+      "description": "The agent that grows with you",
       "domains": [
         "AI/ML"
       ],
       "roles": [
         "Agent"
       ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+413",
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+336",
       "trend_windows": {
         "3d": {
-          "stars": 613,
+          "stars": 712,
           "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 613,
+          "stars": 712,
           "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 613,
+          "stars": 712,
           "observed": 2,
           "days": 7
         }
       },
-      "stars": 3197,
-      "forks": 434,
-      "url": "https://github.com/MiniMax-AI/minimax-code",
-      "updated_at": "2026-12-10T10:05:54Z"
+      "stars": 270839,
+      "forks": 61908,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "updated_at": "2026-12-12T12:16:11Z"
     },
     {
-      "full_name": "forcedotcom/sf-skills",
-      "name": "forcedotcom / sf-skills",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "full_name": "weave-os/router",
+      "name": "weave-os / router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
       "domains": [
-        "AI/ML",
-        "UI/UX"
+        "AI/ML"
       ],
       "roles": [
         "Agent"
       ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+213",
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+293",
       "trend_windows": {
         "3d": {
-          "stars": 213,
+          "stars": 293,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 213,
+          "stars": 293,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 213,
+          "stars": 293,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 1439,
-      "forks": 491,
-      "url": "https://github.com/forcedotcom/sf-skills",
-      "updated_at": "2026-12-11T09:25:39Z"
+      "stars": 6139,
+      "forks": 314,
+      "url": "https://github.com/weave-os/router",
+      "updated_at": "2026-12-12T07:30:13Z"
+    },
+    {
+      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "name": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
+      "description": "Lua 프로젝트입니다.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Lua",
+      "color": "#77736b",
+      "gained": "+108",
+      "trend_windows": {
+        "3d": {
+          "stars": 108,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 108,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 108,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 2141,
+      "forks": 665,
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "updated_at": "2026-12-12T09:01:40Z"
     }
   ]
 }
