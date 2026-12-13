@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:17:11.797478+00:00",
+  "generated_at": "2026-12-13T09:58:12.777906+00:00",
   "items": [
     {
       "full_name": "twobirdsfly/Hentai-Park",
@@ -13,64 +13,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+1,638",
+      "gained": "+1,618",
       "trend_windows": {
         "3d": {
-          "stars": 1638,
-          "observed": 1,
+          "stars": 3256,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 1638,
-          "observed": 1,
+          "stars": 3256,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 1638,
-          "observed": 1,
+          "stars": 3256,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 9033,
-      "forks": 942,
+      "stars": 10423,
+      "forks": 1302,
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "updated_at": "2026-12-12T08:09:19Z"
-    },
-    {
-      "full_name": "BaaRai/ARTEX",
-      "name": "BaaRai / ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "Go",
-      "color": "#f26e1e",
-      "gained": "+1,501",
-      "trend_windows": {
-        "3d": {
-          "stars": 1501,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1501,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1501,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 38531,
-      "forks": 13935,
-      "url": "https://github.com/BaaRai/ARTEX",
-      "updated_at": "2026-12-12T07:49:11Z"
+      "updated_at": "2026-12-12T16:33:13Z"
     },
     {
       "full_name": "cloudflare/security-audit-skill",
@@ -84,26 +48,26 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+1,418",
+      "gained": "+1,416",
       "trend_windows": {
         "3d": {
-          "stars": 1871,
-          "observed": 2,
+          "stars": 3287,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 1871,
-          "observed": 2,
+          "stars": 3287,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 1871,
-          "observed": 2,
+          "stars": 3287,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 85831,
-      "forks": 5966,
+      "stars": 86537,
+      "forks": 6240,
       "url": "https://github.com/cloudflare/security-audit-skill",
       "updated_at": "2026-12-09T20:51:48Z"
     },
@@ -120,28 +84,28 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+1,273",
+      "gained": "+1,274",
       "trend_windows": {
         "3d": {
-          "stars": 1856,
+          "stars": 3016,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 1856,
-          "observed": 3,
+          "stars": 3130,
+          "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 1856,
-          "observed": 3,
+          "stars": 3130,
+          "observed": 4,
           "days": 7
         }
       },
-      "stars": 37389,
-      "forks": 2513,
+      "stars": 38291,
+      "forks": 2742,
       "url": "https://github.com/mksglu/context-mode",
-      "updated_at": "2026-12-12T03:31:22Z"
+      "updated_at": "2026-12-13T03:33:21Z"
     },
     {
       "full_name": "DietrichGebert/ponytail",
@@ -156,28 +120,64 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+1,110",
+      "gained": "+1,109",
       "trend_windows": {
         "3d": {
-          "stars": 1755,
+          "stars": 2864,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2864,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2864,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 211077,
+      "forks": 12606,
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "updated_at": "2026-12-13T04:58:39Z"
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "name": "BaaRai / ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+1,090",
+      "trend_windows": {
+        "3d": {
+          "stars": 2591,
           "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 1755,
+          "stars": 2591,
           "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 1755,
+          "stars": 2591,
           "observed": 2,
           "days": 7
         }
       },
-      "stars": 209943,
-      "forks": 12314,
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "updated_at": "2026-12-12T04:18:38Z"
+      "stars": 39668,
+      "forks": 14467,
+      "url": "https://github.com/BaaRai/ARTEX",
+      "updated_at": "2026-12-13T07:36:28Z"
     },
     {
       "full_name": "zed-industries/gpui",
@@ -192,28 +192,28 @@
       ],
       "language": "Rust",
       "color": "#4778d7",
-      "gained": "+648",
+      "gained": "+649",
       "trend_windows": {
         "3d": {
-          "stars": 2644,
+          "stars": 2375,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 2644,
-          "observed": 3,
+          "stars": 3293,
+          "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 2644,
-          "observed": 3,
+          "stars": 3293,
+          "observed": 4,
           "days": 7
         }
       },
-      "stars": 5688,
-      "forks": 332,
+      "stars": 6220,
+      "forks": 544,
       "url": "https://github.com/zed-industries/gpui",
-      "updated_at": "2026-12-12T12:12:48Z"
+      "updated_at": "2026-12-13T09:50:48Z"
     },
     {
       "full_name": "koala73/worldmonitor",
@@ -228,28 +228,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+608",
+      "gained": "+607",
       "trend_windows": {
         "3d": {
-          "stars": 1385,
+          "stars": 1888,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 1385,
-          "observed": 3,
+          "stars": 1992,
+          "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 1385,
-          "observed": 3,
+          "stars": 1992,
+          "observed": 4,
           "days": 7
         }
       },
-      "stars": 93211,
-      "forks": 14665,
+      "stars": 93745,
+      "forks": 14828,
       "url": "https://github.com/koala73/worldmonitor",
-      "updated_at": "2026-12-12T12:16:29Z"
+      "updated_at": "2026-12-13T08:46:30Z"
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -263,28 +263,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+336",
+      "gained": "+342",
       "trend_windows": {
         "3d": {
-          "stars": 712,
-          "observed": 2,
+          "stars": 1054,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 712,
-          "observed": 2,
+          "stars": 1054,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 712,
-          "observed": 2,
+          "stars": 1054,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 270839,
-      "forks": 61908,
+      "stars": 271324,
+      "forks": 62211,
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated_at": "2026-12-12T12:16:11Z"
+      "updated_at": "2026-12-13T09:58:14Z"
     },
     {
       "full_name": "weave-os/router",
@@ -301,25 +301,25 @@
       "gained": "+293",
       "trend_windows": {
         "3d": {
-          "stars": 293,
-          "observed": 1,
+          "stars": 586,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 293,
-          "observed": 1,
+          "stars": 586,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 293,
-          "observed": 1,
+          "stars": 586,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 6139,
-      "forks": 314,
+      "stars": 6406,
+      "forks": 475,
       "url": "https://github.com/weave-os/router",
-      "updated_at": "2026-12-12T07:30:13Z"
+      "updated_at": "2026-12-13T07:29:47Z"
     },
     {
       "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -336,25 +336,25 @@
       "gained": "+108",
       "trend_windows": {
         "3d": {
-          "stars": 108,
-          "observed": 1,
+          "stars": 216,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 108,
-          "observed": 1,
+          "stars": 216,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 108,
-          "observed": 1,
+          "stars": 216,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 2141,
-      "forks": 665,
+      "stars": 2236,
+      "forks": 874,
       "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "updated_at": "2026-12-12T09:01:40Z"
+      "updated_at": "2026-12-12T23:15:29Z"
     }
   ]
 }
