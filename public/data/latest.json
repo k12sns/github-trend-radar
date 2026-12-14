@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:58:12.777906+00:00",
+  "generated_at": "2026-12-14T10:39:40.954823+00:00",
   "items": [
     {
       "full_name": "twobirdsfly/Hentai-Park",
@@ -13,99 +13,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+1,618",
+      "gained": "+1,646",
       "trend_windows": {
         "3d": {
-          "stars": 3256,
-          "observed": 2,
+          "stars": 4902,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3256,
-          "observed": 2,
+          "stars": 4902,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 3256,
-          "observed": 2,
+          "stars": 4902,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 10423,
-      "forks": 1302,
+      "stars": 13776,
+      "forks": 1768,
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "updated_at": "2026-12-12T16:33:13Z"
-    },
-    {
-      "full_name": "cloudflare/security-audit-skill",
-      "name": "cloudflare / security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "domains": [
-        "DevOps"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+1,416",
-      "trend_windows": {
-        "3d": {
-          "stars": 3287,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 3287,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 3287,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 86537,
-      "forks": 6240,
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "updated_at": "2026-12-09T20:51:48Z"
-    },
-    {
-      "full_name": "mksglu/context-mode",
-      "name": "mksglu / context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Ze",
-      "domains": [
-        "Database"
-      ],
-      "roles": [
-        "Agent",
-        "Plugin"
-      ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+1,274",
-      "trend_windows": {
-        "3d": {
-          "stars": 3016,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 3130,
-          "observed": 4,
-          "days": 5
-        },
-        "7d": {
-          "stars": 3130,
-          "observed": 4,
-          "days": 7
-        }
-      },
-      "stars": 38291,
-      "forks": 2742,
-      "url": "https://github.com/mksglu/context-mode",
-      "updated_at": "2026-12-13T03:33:21Z"
+      "updated_at": "2026-12-14T09:48:44Z"
     },
     {
       "full_name": "DietrichGebert/ponytail",
@@ -120,100 +49,99 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+1,109",
+      "gained": "+1,316",
       "trend_windows": {
         "3d": {
-          "stars": 2864,
+          "stars": 3535,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 2864,
-          "observed": 3,
+          "stars": 4180,
+          "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 2864,
-          "observed": 3,
+          "stars": 4180,
+          "observed": 4,
           "days": 7
         }
       },
-      "stars": 211077,
-      "forks": 12606,
+      "stars": 212785,
+      "forks": 12860,
       "url": "https://github.com/DietrichGebert/ponytail",
-      "updated_at": "2026-12-13T04:58:39Z"
+      "updated_at": "2026-12-14T10:38:40Z"
     },
     {
-      "full_name": "BaaRai/ARTEX",
-      "name": "BaaRai / ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "full_name": "mksglu/context-mode",
+      "name": "mksglu / context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Ze",
       "domains": [
-        "AI/ML",
-        "UI/UX"
+        "Database"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+1,059",
+      "trend_windows": {
+        "3d": {
+          "stars": 3606,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4189,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4189,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 39809,
+      "forks": 2824,
+      "url": "https://github.com/mksglu/context-mode",
+      "updated_at": "2026-12-14T10:34:16Z"
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "name": "cloudflare / security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "domains": [
+        "DevOps"
       ],
       "roles": [
         "Agent"
       ],
-      "language": "Go",
-      "color": "#f26e1e",
-      "gained": "+1,090",
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+820",
       "trend_windows": {
         "3d": {
-          "stars": 2591,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2591,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2591,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 39668,
-      "forks": 14467,
-      "url": "https://github.com/BaaRai/ARTEX",
-      "updated_at": "2026-12-13T07:36:28Z"
-    },
-    {
-      "full_name": "zed-industries/gpui",
-      "name": "zed-industries / gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Rust",
-      "color": "#4778d7",
-      "gained": "+649",
-      "trend_windows": {
-        "3d": {
-          "stars": 2375,
+          "stars": 3654,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3293,
+          "stars": 4107,
           "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 3293,
+          "stars": 4107,
           "observed": 4,
           "days": 7
         }
       },
-      "stars": 6220,
-      "forks": 544,
-      "url": "https://github.com/zed-industries/gpui",
-      "updated_at": "2026-12-13T09:50:48Z"
+      "stars": 87414,
+      "forks": 6438,
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "updated_at": "2026-12-09T20:51:48Z"
     },
     {
       "full_name": "koala73/worldmonitor",
@@ -228,28 +156,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+607",
+      "gained": "+604",
       "trend_windows": {
         "3d": {
-          "stars": 1888,
+          "stars": 1819,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 1992,
-          "observed": 4,
+          "stars": 2596,
+          "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 1992,
-          "observed": 4,
+          "stars": 2596,
+          "observed": 5,
           "days": 7
         }
       },
-      "stars": 93745,
-      "forks": 14828,
+      "stars": 94603,
+      "forks": 15011,
       "url": "https://github.com/koala73/worldmonitor",
-      "updated_at": "2026-12-13T08:46:30Z"
+      "updated_at": "2026-12-14T10:38:00Z"
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -263,33 +191,68 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+342",
+      "gained": "+576",
       "trend_windows": {
         "3d": {
-          "stars": 1054,
+          "stars": 1254,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 1054,
-          "observed": 3,
+          "stars": 1630,
+          "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 1054,
-          "observed": 3,
+          "stars": 1630,
+          "observed": 4,
           "days": 7
         }
       },
-      "stars": 271324,
-      "forks": 62211,
+      "stars": 271955,
+      "forks": 62509,
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated_at": "2026-12-13T09:58:14Z"
+      "updated_at": "2026-12-14T10:35:58Z"
     },
     {
-      "full_name": "weave-os/router",
-      "name": "weave-os / router",
-      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "full_name": "AlexsJones/llmfit",
+      "name": "AlexsJones / llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+202",
+      "trend_windows": {
+        "3d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 202,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 40494,
+      "forks": 2821,
+      "url": "https://github.com/AlexsJones/llmfit",
+      "updated_at": "2026-12-14T10:24:00Z"
+    },
+    {
+      "full_name": "abhinavxd/libredesk",
+      "name": "abhinavxd / libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
       "domains": [
         "AI/ML"
       ],
@@ -298,63 +261,99 @@
       ],
       "language": "Go",
       "color": "#f26e1e",
-      "gained": "+293",
+      "gained": "+134",
       "trend_windows": {
         "3d": {
-          "stars": 586,
-          "observed": 2,
+          "stars": 134,
+          "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 586,
-          "observed": 2,
+          "stars": 134,
+          "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 586,
-          "observed": 2,
+          "stars": 134,
+          "observed": 1,
           "days": 7
         }
       },
-      "stars": 6406,
-      "forks": 475,
-      "url": "https://github.com/weave-os/router",
-      "updated_at": "2026-12-13T07:29:47Z"
+      "stars": 4549,
+      "forks": 592,
+      "url": "https://github.com/abhinavxd/libredesk",
+      "updated_at": "2026-12-13T20:08:57Z"
     },
     {
-      "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "name": "PathOfBuildingCommunity / PathOfBuilding-PoE2",
-      "description": "Lua 프로젝트입니다.",
+      "full_name": "KeygraphHQ/shannon",
+      "name": "KeygraphHQ / shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "domains": [
-        "UI/UX"
+        "AI/ML",
+        "Database"
+      ],
+      "roles": [
+        "API"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+83",
+      "trend_windows": {
+        "3d": {
+          "stars": 83,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 83,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 83,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 53747,
+      "forks": 6513,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "updated_at": "2026-12-02T09:11:25Z"
+    },
+    {
+      "full_name": "shiyu-coder/Kronos",
+      "name": "shiyu-coder / Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "domains": [
+        "AI/ML"
       ],
       "roles": [
         "Framework"
       ],
-      "language": "Lua",
-      "color": "#77736b",
-      "gained": "+108",
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+67",
       "trend_windows": {
         "3d": {
-          "stars": 216,
-          "observed": 2,
+          "stars": 67,
+          "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 216,
-          "observed": 2,
+          "stars": 67,
+          "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 216,
-          "observed": 2,
+          "stars": 67,
+          "observed": 1,
           "days": 7
         }
       },
-      "stars": 2236,
-      "forks": 874,
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "updated_at": "2026-12-12T23:15:29Z"
+      "stars": 49227,
+      "forks": 8251,
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "updated_at": "2026-04-13T12:38:49Z"
     }
   ]
 }
