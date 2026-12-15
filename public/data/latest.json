@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-14T10:39:40.954823+00:00",
+  "generated_at": "2026-12-15T16:42:24.133979+00:00",
   "items": [
+    {
+      "full_name": "heygen-com/hyperframes",
+      "name": "heygen-com / hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+3,188",
+      "trend_windows": {
+        "3d": {
+          "stars": 3188,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3188,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3188,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 106205,
+      "forks": 10050,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "updated_at": "2026-12-15T16:40:20Z"
+    },
     {
       "full_name": "twobirdsfly/Hentai-Park",
       "name": "twobirdsfly / Hentai-Park",
@@ -13,64 +48,98 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+1,646",
+      "gained": "+2,655",
       "trend_windows": {
         "3d": {
-          "stars": 4902,
+          "stars": 5919,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4902,
-          "observed": 3,
+          "stars": 7557,
+          "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 4902,
-          "observed": 3,
+          "stars": 7557,
+          "observed": 4,
           "days": 7
         }
       },
-      "stars": 13776,
-      "forks": 1768,
+      "stars": 17117,
+      "forks": 2010,
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "updated_at": "2026-12-14T09:48:44Z"
+      "updated_at": "2026-12-15T05:46:03Z"
     },
     {
-      "full_name": "DietrichGebert/ponytail",
-      "name": "DietrichGebert / ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "full_name": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "domains": [
         "AI/ML"
       ],
       "roles": [
-        "Agent",
-        "Plugin"
+        "Agent"
       ],
-      "language": "JavaScript",
+      "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,316",
+      "gained": "+1,689",
       "trend_windows": {
         "3d": {
-          "stars": 3535,
+          "stars": 3087,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4180,
-          "observed": 4,
+          "stars": 3087,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 4180,
-          "observed": 4,
+          "stars": 3087,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 212785,
-      "forks": 12860,
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "updated_at": "2026-12-14T10:38:40Z"
+      "stars": 15286,
+      "forks": 2759,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "updated_at": "2026-12-15T16:36:56Z"
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "name": "horizon-rust / horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,215",
+      "trend_windows": {
+        "3d": {
+          "stars": 1215,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1215,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1215,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 13686,
+      "forks": 2548,
+      "url": "https://github.com/horizon-rust/horizon",
+      "updated_at": "2026-12-15T16:41:19Z"
     },
     {
       "full_name": "mksglu/context-mode",
@@ -85,99 +154,63 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+1,059",
+      "gained": "+970",
       "trend_windows": {
         "3d": {
-          "stars": 3606,
+          "stars": 3303,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4189,
+          "stars": 5045,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 4189,
-          "observed": 5,
+          "stars": 5159,
+          "observed": 6,
           "days": 7
         }
       },
-      "stars": 39809,
-      "forks": 2824,
+      "stars": 40964,
+      "forks": 2714,
       "url": "https://github.com/mksglu/context-mode",
-      "updated_at": "2026-12-14T10:34:16Z"
+      "updated_at": "2026-12-15T13:37:01Z"
     },
     {
-      "full_name": "cloudflare/security-audit-skill",
-      "name": "cloudflare / security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "domains": [
-        "DevOps"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+820",
-      "trend_windows": {
-        "3d": {
-          "stars": 3654,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 4107,
-          "observed": 4,
-          "days": 5
-        },
-        "7d": {
-          "stars": 4107,
-          "observed": 4,
-          "days": 7
-        }
-      },
-      "stars": 87414,
-      "forks": 6438,
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "updated_at": "2026-12-09T20:51:48Z"
-    },
-    {
-      "full_name": "koala73/worldmonitor",
-      "name": "koala73 / worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "domains": [
         "AI/ML"
       ],
       "roles": [
-        "Agent",
-        "Plugin"
+        "Agent"
       ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+604",
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+904",
       "trend_windows": {
         "3d": {
-          "stars": 1819,
-          "observed": 3,
+          "stars": 904,
+          "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 2596,
-          "observed": 5,
+          "stars": 904,
+          "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 2596,
-          "observed": 5,
+          "stars": 904,
+          "observed": 1,
           "days": 7
         }
       },
-      "stars": 94603,
-      "forks": 15011,
-      "url": "https://github.com/koala73/worldmonitor",
-      "updated_at": "2026-12-14T10:38:00Z"
+      "stars": 347972,
+      "forks": 29561,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-15T13:20:28Z"
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -191,169 +224,134 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+576",
+      "gained": "+671",
       "trend_windows": {
         "3d": {
-          "stars": 1254,
+          "stars": 1589,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 1630,
-          "observed": 4,
+          "stars": 2301,
+          "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 1630,
-          "observed": 4,
+          "stars": 2301,
+          "observed": 5,
           "days": 7
         }
       },
-      "stars": 271955,
-      "forks": 62509,
+      "stars": 272788,
+      "forks": 62529,
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated_at": "2026-12-14T10:35:58Z"
+      "updated_at": "2026-12-15T16:41:50Z"
     },
     {
-      "full_name": "AlexsJones/llmfit",
-      "name": "AlexsJones / llmfit",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "full_name": "danieldaeschle/rusty-teams",
+      "name": "danieldaeschle / rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
       "domains": [
-        "AI/ML"
+        "UI/UX"
       ],
       "roles": [
-        "Framework"
+        "CLI"
       ],
       "language": "Rust",
       "color": "#4778d7",
-      "gained": "+202",
+      "gained": "+616",
       "trend_windows": {
         "3d": {
-          "stars": 202,
+          "stars": 616,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 202,
+          "stars": 616,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 202,
+          "stars": 616,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 40494,
-      "forks": 2821,
-      "url": "https://github.com/AlexsJones/llmfit",
-      "updated_at": "2026-12-14T10:24:00Z"
+      "stars": 1631,
+      "forks": 199,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "updated_at": "2026-12-15T16:26:26Z"
     },
     {
-      "full_name": "abhinavxd/libredesk",
-      "name": "abhinavxd / libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "full_name": "obra/superpowers",
+      "name": "obra / superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
       "domains": [
         "AI/ML"
       ],
       "roles": [
-        "Agent"
-      ],
-      "language": "Go",
-      "color": "#f26e1e",
-      "gained": "+134",
-      "trend_windows": {
-        "3d": {
-          "stars": 134,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 134,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 134,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 4549,
-      "forks": 592,
-      "url": "https://github.com/abhinavxd/libredesk",
-      "updated_at": "2026-12-13T20:08:57Z"
-    },
-    {
-      "full_name": "KeygraphHQ/shannon",
-      "name": "KeygraphHQ / shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "domains": [
-        "AI/ML",
-        "Database"
-      ],
-      "roles": [
-        "API"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+83",
-      "trend_windows": {
-        "3d": {
-          "stars": 83,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 83,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 83,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 53747,
-      "forks": 6513,
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "updated_at": "2026-12-02T09:11:25Z"
-    },
-    {
-      "full_name": "shiyu-coder/Kronos",
-      "name": "shiyu-coder / Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
+        "Agent",
         "Framework"
       ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+67",
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+589",
       "trend_windows": {
         "3d": {
-          "stars": 67,
+          "stars": 589,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 67,
+          "stars": 589,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 67,
+          "stars": 589,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 49227,
-      "forks": 8251,
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "updated_at": "2026-04-13T12:38:49Z"
+      "stars": 338304,
+      "forks": 30202,
+      "url": "https://github.com/obra/superpowers",
+      "updated_at": "2026-12-12T00:33:23Z"
+    },
+    {
+      "full_name": "openai/plugins",
+      "name": "openai / plugins",
+      "description": "OpenAI Plugins",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+232",
+      "trend_windows": {
+        "3d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 232,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 9006,
+      "forks": 1184,
+      "url": "https://github.com/openai/plugins",
+      "updated_at": "2026-12-14T22:05:03Z"
     }
   ]
 }
