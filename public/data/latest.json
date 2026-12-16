@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:42:24.133979+00:00",
+  "generated_at": "2026-12-16T10:10:17.736788+00:00",
   "items": [
     {
       "full_name": "heygen-com/hyperframes",
@@ -13,28 +13,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+3,188",
+      "gained": "+3,193",
       "trend_windows": {
         "3d": {
-          "stars": 3188,
-          "observed": 1,
+          "stars": 6381,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 3188,
-          "observed": 1,
+          "stars": 6381,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 3188,
-          "observed": 1,
+          "stars": 6381,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 106205,
-      "forks": 10050,
+      "stars": 107670,
+      "forks": 10148,
       "url": "https://github.com/heygen-com/hyperframes",
-      "updated_at": "2026-12-15T16:40:20Z"
+      "updated_at": "2026-12-16T10:09:51Z"
     },
     {
       "full_name": "twobirdsfly/Hentai-Park",
@@ -48,28 +48,28 @@
       ],
       "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+2,655",
+      "gained": "+2,654",
       "trend_windows": {
         "3d": {
-          "stars": 5919,
+          "stars": 6955,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 7557,
-          "observed": 4,
+          "stars": 10211,
+          "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 7557,
-          "observed": 4,
+          "stars": 10211,
+          "observed": 5,
           "days": 7
         }
       },
-      "stars": 17117,
-      "forks": 2010,
+      "stars": 18162,
+      "forks": 2137,
       "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "updated_at": "2026-12-15T05:46:03Z"
+      "updated_at": "2026-12-16T10:08:52Z"
     },
     {
       "full_name": "BitterSecurity/Decepticon",
@@ -83,28 +83,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,689",
+      "gained": "+1,685",
       "trend_windows": {
         "3d": {
-          "stars": 3087,
+          "stars": 4088,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3087,
+          "stars": 4088,
           "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 3087,
+          "stars": 4088,
           "observed": 3,
           "days": 7
         }
       },
-      "stars": 15286,
-      "forks": 2759,
+      "stars": 17032,
+      "forks": 3014,
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "updated_at": "2026-12-15T16:36:56Z"
+      "updated_at": "2026-12-16T09:45:53Z"
     },
     {
       "full_name": "horizon-rust/horizon",
@@ -118,28 +118,28 @@
       ],
       "language": "Rust",
       "color": "#4778d7",
-      "gained": "+1,215",
+      "gained": "+1,216",
       "trend_windows": {
         "3d": {
-          "stars": 1215,
-          "observed": 1,
+          "stars": 2431,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 1215,
-          "observed": 1,
+          "stars": 2431,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 1215,
-          "observed": 1,
+          "stars": 2431,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 13686,
-      "forks": 2548,
+      "stars": 14396,
+      "forks": 2580,
       "url": "https://github.com/horizon-rust/horizon",
-      "updated_at": "2026-12-15T16:41:19Z"
+      "updated_at": "2026-12-16T08:40:49Z"
     },
     {
       "full_name": "mksglu/context-mode",
@@ -154,28 +154,28 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+970",
+      "gained": "+968",
       "trend_windows": {
         "3d": {
-          "stars": 3303,
+          "stars": 2997,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 5045,
+          "stars": 5544,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 5159,
-          "observed": 6,
+          "stars": 6127,
+          "observed": 7,
           "days": 7
         }
       },
-      "stars": 40964,
-      "forks": 2714,
+      "stars": 41518,
+      "forks": 2762,
       "url": "https://github.com/mksglu/context-mode",
-      "updated_at": "2026-12-15T13:37:01Z"
+      "updated_at": "2026-12-16T07:06:36Z"
     },
     {
       "full_name": "mattpocock/skills",
@@ -189,28 +189,28 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+904",
+      "gained": "+953",
       "trend_windows": {
         "3d": {
-          "stars": 904,
-          "observed": 1,
+          "stars": 1857,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 904,
-          "observed": 1,
+          "stars": 1857,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 904,
-          "observed": 1,
+          "stars": 1857,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 347972,
-      "forks": 29561,
+      "stars": 348872,
+      "forks": 29637,
       "url": "https://github.com/mattpocock/skills",
-      "updated_at": "2026-12-15T13:20:28Z"
+      "updated_at": "2026-12-16T08:07:36Z"
     },
     {
       "full_name": "NousResearch/hermes-agent",
@@ -224,28 +224,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+671",
+      "gained": "+672",
       "trend_windows": {
         "3d": {
-          "stars": 1589,
+          "stars": 1919,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 2301,
+          "stars": 2597,
           "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 2301,
-          "observed": 5,
+          "stars": 2973,
+          "observed": 6,
           "days": 7
         }
       },
-      "stars": 272788,
-      "forks": 62529,
+      "stars": 273313,
+      "forks": 62638,
       "url": "https://github.com/NousResearch/hermes-agent",
-      "updated_at": "2026-12-15T16:41:50Z"
+      "updated_at": "2026-12-16T10:08:41Z"
     },
     {
       "full_name": "danieldaeschle/rusty-teams",
@@ -259,28 +259,28 @@
       ],
       "language": "Rust",
       "color": "#4778d7",
-      "gained": "+616",
+      "gained": "+621",
       "trend_windows": {
         "3d": {
-          "stars": 616,
-          "observed": 1,
+          "stars": 1237,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 616,
-          "observed": 1,
+          "stars": 1237,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 616,
-          "observed": 1,
+          "stars": 1237,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 1631,
-      "forks": 199,
+      "stars": 2175,
+      "forks": 252,
       "url": "https://github.com/danieldaeschle/rusty-teams",
-      "updated_at": "2026-12-15T16:26:26Z"
+      "updated_at": "2026-12-16T09:53:18Z"
     },
     {
       "full_name": "obra/superpowers",
@@ -295,28 +295,28 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+589",
+      "gained": "+588",
       "trend_windows": {
         "3d": {
-          "stars": 589,
-          "observed": 1,
+          "stars": 1177,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 589,
-          "observed": 1,
+          "stars": 1177,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 589,
-          "observed": 1,
+          "stars": 1177,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 338304,
-      "forks": 30202,
+      "stars": 338867,
+      "forks": 30235,
       "url": "https://github.com/obra/superpowers",
-      "updated_at": "2026-12-12T00:33:23Z"
+      "updated_at": "2026-12-15T23:21:03Z"
     },
     {
       "full_name": "openai/plugins",
@@ -330,26 +330,26 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+232",
+      "gained": "+106",
       "trend_windows": {
         "3d": {
-          "stars": 232,
-          "observed": 1,
+          "stars": 338,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 232,
-          "observed": 1,
+          "stars": 338,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 232,
-          "observed": 1,
+          "stars": 338,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 9006,
-      "forks": 1184,
+      "stars": 9436,
+      "forks": 1217,
       "url": "https://github.com/openai/plugins",
       "updated_at": "2026-12-14T22:05:03Z"
     }
