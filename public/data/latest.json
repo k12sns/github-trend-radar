@@ -1,76 +1,6 @@
 {
-  "generated_at": "2026-12-16T10:10:17.736788+00:00",
+  "generated_at": "2026-12-17T03:12:11.390921+00:00",
   "items": [
-    {
-      "full_name": "heygen-com/hyperframes",
-      "name": "heygen-com / hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+3,193",
-      "trend_windows": {
-        "3d": {
-          "stars": 6381,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 6381,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 6381,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 107670,
-      "forks": 10148,
-      "url": "https://github.com/heygen-com/hyperframes",
-      "updated_at": "2026-12-16T10:09:51Z"
-    },
-    {
-      "full_name": "twobirdsfly/Hentai-Park",
-      "name": "twobirdsfly / Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privac",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "CLI"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+2,654",
-      "trend_windows": {
-        "3d": {
-          "stars": 6955,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 10211,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 10211,
-          "observed": 5,
-          "days": 7
-        }
-      },
-      "stars": 18162,
-      "forks": 2137,
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "updated_at": "2026-12-16T10:08:52Z"
-    },
     {
       "full_name": "BitterSecurity/Decepticon",
       "name": "BitterSecurity / Decepticon",
@@ -83,99 +13,63 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,685",
+      "gained": "+2,614",
       "trend_windows": {
         "3d": {
-          "stars": 4088,
+          "stars": 5988,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4088,
+          "stars": 5988,
           "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 4088,
+          "stars": 5988,
           "observed": 3,
           "days": 7
         }
       },
-      "stars": 17032,
-      "forks": 3014,
+      "stars": 18098,
+      "forks": 3106,
       "url": "https://github.com/BitterSecurity/Decepticon",
-      "updated_at": "2026-12-16T09:45:53Z"
+      "updated_at": "2026-12-17T03:07:34Z"
     },
     {
-      "full_name": "horizon-rust/horizon",
-      "name": "horizon-rust / horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
+      "full_name": "heygen-com/hyperframes",
+      "name": "heygen-com / hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "domains": [
-        "UI/UX"
+        "AI/ML"
       ],
       "roles": [
-        "Framework"
+        "Agent"
       ],
-      "language": "Rust",
+      "language": "TypeScript",
       "color": "#4778d7",
-      "gained": "+1,216",
+      "gained": "+2,118",
       "trend_windows": {
         "3d": {
-          "stars": 2431,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2431,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2431,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 14396,
-      "forks": 2580,
-      "url": "https://github.com/horizon-rust/horizon",
-      "updated_at": "2026-12-16T08:40:49Z"
-    },
-    {
-      "full_name": "mksglu/context-mode",
-      "name": "mksglu / context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Ze",
-      "domains": [
-        "Database"
-      ],
-      "roles": [
-        "Agent",
-        "Plugin"
-      ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+968",
-      "trend_windows": {
-        "3d": {
-          "stars": 2997,
+          "stars": 8499,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 5544,
-          "observed": 5,
+          "stars": 8499,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 6127,
-          "observed": 7,
+          "stars": 8499,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 41518,
-      "forks": 2762,
-      "url": "https://github.com/mksglu/context-mode",
-      "updated_at": "2026-12-16T07:06:36Z"
+      "stars": 108752,
+      "forks": 10144,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "updated_at": "2026-12-17T03:10:58Z"
     },
     {
       "full_name": "mattpocock/skills",
@@ -189,63 +83,63 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+953",
+      "gained": "+1,313",
       "trend_windows": {
         "3d": {
-          "stars": 1857,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1857,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1857,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 348872,
-      "forks": 29637,
-      "url": "https://github.com/mattpocock/skills",
-      "updated_at": "2026-12-16T08:07:36Z"
-    },
-    {
-      "full_name": "NousResearch/hermes-agent",
-      "name": "NousResearch / hermes-agent",
-      "description": "The agent that grows with you",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+672",
-      "trend_windows": {
-        "3d": {
-          "stars": 1919,
+          "stars": 3170,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 2597,
-          "observed": 5,
+          "stars": 3170,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 2973,
-          "observed": 6,
+          "stars": 3170,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 273313,
-      "forks": 62638,
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "updated_at": "2026-12-16T10:08:41Z"
+      "stars": 349764,
+      "forks": 29663,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-16T08:07:36Z"
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "name": "horizon-rust / horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,040",
+      "trend_windows": {
+        "3d": {
+          "stars": 3471,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3471,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3471,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 14884,
+      "forks": 2516,
+      "url": "https://github.com/horizon-rust/horizon",
+      "updated_at": "2026-12-17T01:44:49Z"
     },
     {
       "full_name": "danieldaeschle/rusty-teams",
@@ -259,64 +153,63 @@
       ],
       "language": "Rust",
       "color": "#4778d7",
-      "gained": "+621",
+      "gained": "+825",
       "trend_windows": {
         "3d": {
-          "stars": 1237,
-          "observed": 2,
+          "stars": 2062,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 1237,
-          "observed": 2,
+          "stars": 2062,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 1237,
-          "observed": 2,
+          "stars": 2062,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 2175,
-      "forks": 252,
+      "stars": 2665,
+      "forks": 286,
       "url": "https://github.com/danieldaeschle/rusty-teams",
-      "updated_at": "2026-12-16T09:53:18Z"
+      "updated_at": "2026-12-16T22:21:24Z"
     },
     {
-      "full_name": "obra/superpowers",
-      "name": "obra / superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "name": "shanraisshan / claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "domains": [
         "AI/ML"
       ],
       "roles": [
-        "Agent",
-        "Framework"
+        "Agent"
       ],
-      "language": "Shell",
+      "language": "HTML",
       "color": "#77736b",
-      "gained": "+588",
+      "gained": "+753",
       "trend_windows": {
         "3d": {
-          "stars": 1177,
-          "observed": 2,
+          "stars": 753,
+          "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 1177,
-          "observed": 2,
+          "stars": 753,
+          "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 1177,
-          "observed": 2,
+          "stars": 753,
+          "observed": 1,
           "days": 7
         }
       },
-      "stars": 338867,
-      "forks": 30235,
-      "url": "https://github.com/obra/superpowers",
-      "updated_at": "2026-12-15T23:21:03Z"
+      "stars": 71459,
+      "forks": 7030,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "updated_at": "2026-12-17T03:05:08Z"
     },
     {
       "full_name": "openai/plugins",
@@ -330,28 +223,136 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+106",
+      "gained": "+620",
       "trend_windows": {
         "3d": {
-          "stars": 338,
-          "observed": 2,
+          "stars": 958,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 338,
-          "observed": 2,
+          "stars": 958,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 338,
-          "observed": 2,
+          "stars": 958,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 9436,
-      "forks": 1217,
+      "stars": 10245,
+      "forks": 1259,
       "url": "https://github.com/openai/plugins",
       "updated_at": "2026-12-14T22:05:03Z"
+    },
+    {
+      "full_name": "Zaneris/passenger",
+      "name": "Zaneris / passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding age",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent",
+        "API"
+      ],
+      "language": "C#",
+      "color": "#77736b",
+      "gained": "+523",
+      "trend_windows": {
+        "3d": {
+          "stars": 523,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 523,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 523,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 1926,
+      "forks": 141,
+      "url": "https://github.com/Zaneris/passenger",
+      "updated_at": "2026-12-16T16:30:52Z"
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "name": "aquasecurity / trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+48",
+      "trend_windows": {
+        "3d": {
+          "stars": 48,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 48,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 48,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 40533,
+      "forks": 1068,
+      "url": "https://github.com/aquasecurity/trivy",
+      "updated_at": "2026-12-16T13:01:48Z"
+    },
+    {
+      "full_name": "gofiber/fiber",
+      "name": "gofiber / fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework",
+        "API"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+33",
+      "trend_windows": {
+        "3d": {
+          "stars": 33,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 33,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 33,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 40733,
+      "forks": 2237,
+      "url": "https://github.com/gofiber/fiber",
+      "updated_at": "2026-12-17T01:22:50Z"
     }
   ]
 }

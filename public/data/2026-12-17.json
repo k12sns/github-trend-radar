@@ -1,0 +1,358 @@
+{
+  "generated_at": "2026-12-17T03:12:11.390921+00:00",
+  "items": [
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+2,614",
+      "trend_windows": {
+        "3d": {
+          "stars": 5988,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 5988,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5988,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 18098,
+      "forks": 3106,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "updated_at": "2026-12-17T03:07:34Z"
+    },
+    {
+      "full_name": "heygen-com/hyperframes",
+      "name": "heygen-com / hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+2,118",
+      "trend_windows": {
+        "3d": {
+          "stars": 8499,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 8499,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 8499,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 108752,
+      "forks": 10144,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "updated_at": "2026-12-17T03:10:58Z"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+1,313",
+      "trend_windows": {
+        "3d": {
+          "stars": 3170,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3170,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3170,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 349764,
+      "forks": 29663,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-16T08:07:36Z"
+    },
+    {
+      "full_name": "horizon-rust/horizon",
+      "name": "horizon-rust / horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,040",
+      "trend_windows": {
+        "3d": {
+          "stars": 3471,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3471,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3471,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 14884,
+      "forks": 2516,
+      "url": "https://github.com/horizon-rust/horizon",
+      "updated_at": "2026-12-17T01:44:49Z"
+    },
+    {
+      "full_name": "danieldaeschle/rusty-teams",
+      "name": "danieldaeschle / rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+825",
+      "trend_windows": {
+        "3d": {
+          "stars": 2062,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2062,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2062,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 2665,
+      "forks": 286,
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "updated_at": "2026-12-16T22:21:24Z"
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "name": "shanraisshan / claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "HTML",
+      "color": "#77736b",
+      "gained": "+753",
+      "trend_windows": {
+        "3d": {
+          "stars": 753,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 753,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 753,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 71459,
+      "forks": 7030,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "updated_at": "2026-12-17T03:05:08Z"
+    },
+    {
+      "full_name": "openai/plugins",
+      "name": "openai / plugins",
+      "description": "OpenAI Plugins",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+620",
+      "trend_windows": {
+        "3d": {
+          "stars": 958,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 958,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 958,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 10245,
+      "forks": 1259,
+      "url": "https://github.com/openai/plugins",
+      "updated_at": "2026-12-14T22:05:03Z"
+    },
+    {
+      "full_name": "Zaneris/passenger",
+      "name": "Zaneris / passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding age",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent",
+        "API"
+      ],
+      "language": "C#",
+      "color": "#77736b",
+      "gained": "+523",
+      "trend_windows": {
+        "3d": {
+          "stars": 523,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 523,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 523,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 1926,
+      "forks": 141,
+      "url": "https://github.com/Zaneris/passenger",
+      "updated_at": "2026-12-16T16:30:52Z"
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "name": "aquasecurity / trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+48",
+      "trend_windows": {
+        "3d": {
+          "stars": 48,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 48,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 48,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 40533,
+      "forks": 1068,
+      "url": "https://github.com/aquasecurity/trivy",
+      "updated_at": "2026-12-16T13:01:48Z"
+    },
+    {
+      "full_name": "gofiber/fiber",
+      "name": "gofiber / fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework",
+        "API"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+33",
+      "trend_windows": {
+        "3d": {
+          "stars": 33,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 33,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 33,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 40733,
+      "forks": 2237,
+      "url": "https://github.com/gofiber/fiber",
+      "updated_at": "2026-12-17T01:22:50Z"
+    }
+  ]
+}
