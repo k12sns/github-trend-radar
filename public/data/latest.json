@@ -1,41 +1,6 @@
 {
-  "generated_at": "2026-12-18T02:10:46.383557+00:00",
+  "generated_at": "2026-12-19T02:01:02.540620+00:00",
   "items": [
-    {
-      "full_name": "BitterSecurity/Decepticon",
-      "name": "BitterSecurity / Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+1,419",
-      "trend_windows": {
-        "3d": {
-          "stars": 5718,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 7407,
-          "observed": 4,
-          "days": 5
-        },
-        "7d": {
-          "stars": 7407,
-          "observed": 4,
-          "days": 7
-        }
-      },
-      "stars": 19232,
-      "forks": 3255,
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "updated_at": "2026-12-17T20:45:53Z"
-    },
     {
       "full_name": "mattpocock/skills",
       "name": "mattpocock / skills",
@@ -48,28 +13,28 @@
       ],
       "language": "Shell",
       "color": "#77736b",
-      "gained": "+1,347",
+      "gained": "+1,243",
       "trend_windows": {
         "3d": {
-          "stars": 3613,
+          "stars": 3903,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 4517,
-          "observed": 4,
+          "stars": 5760,
+          "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 4517,
-          "observed": 4,
+          "stars": 5760,
+          "observed": 5,
           "days": 7
         }
       },
-      "stars": 350922,
-      "forks": 29751,
+      "stars": 352090,
+      "forks": 29851,
       "url": "https://github.com/mattpocock/skills",
-      "updated_at": "2026-12-17T12:00:34Z"
+      "updated_at": "2026-12-18T14:01:40Z"
     },
     {
       "full_name": "shanraisshan/claude-code-best-practice",
@@ -83,28 +48,28 @@
       ],
       "language": "HTML",
       "color": "#77736b",
-      "gained": "+1,265",
+      "gained": "+1,184",
       "trend_windows": {
         "3d": {
-          "stars": 2018,
-          "observed": 2,
+          "stars": 3202,
+          "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 2018,
-          "observed": 2,
+          "stars": 3202,
+          "observed": 3,
           "days": 5
         },
         "7d": {
-          "stars": 2018,
-          "observed": 2,
+          "stars": 3202,
+          "observed": 3,
           "days": 7
         }
       },
-      "stars": 72583,
-      "forks": 7105,
+      "stars": 73619,
+      "forks": 7146,
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "updated_at": "2026-12-17T03:37:48Z"
+      "updated_at": "2026-12-18T06:33:30Z"
     },
     {
       "full_name": "openai/plugins",
@@ -118,207 +83,28 @@
       ],
       "language": "JavaScript",
       "color": "#f5b414",
-      "gained": "+1,248",
+      "gained": "+1,136",
       "trend_windows": {
         "3d": {
-          "stars": 1974,
+          "stars": 3004,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 2206,
-          "observed": 4,
+          "stars": 3342,
+          "observed": 5,
           "days": 5
         },
         "7d": {
-          "stars": 2206,
-          "observed": 4,
+          "stars": 3342,
+          "observed": 5,
           "days": 7
         }
       },
-      "stars": 11312,
-      "forks": 1343,
+      "stars": 12023,
+      "forks": 1404,
       "url": "https://github.com/openai/plugins",
       "updated_at": "2026-12-18T00:03:26Z"
-    },
-    {
-      "full_name": "danieldaeschle/rusty-teams",
-      "name": "danieldaeschle / rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "domains": [
-        "UI/UX"
-      ],
-      "roles": [
-        "CLI"
-      ],
-      "language": "Rust",
-      "color": "#4778d7",
-      "gained": "+670",
-      "trend_windows": {
-        "3d": {
-          "stars": 2116,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2732,
-          "observed": 4,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2732,
-          "observed": 4,
-          "days": 7
-        }
-      },
-      "stars": 3080,
-      "forks": 328,
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "updated_at": "2026-12-18T00:07:30Z"
-    },
-    {
-      "full_name": "obra/superpowers",
-      "name": "obra / superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent",
-        "Framework"
-      ],
-      "language": "Shell",
-      "color": "#77736b",
-      "gained": "+571",
-      "trend_windows": {
-        "3d": {
-          "stars": 1748,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1748,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1748,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 339828,
-      "forks": 30258,
-      "url": "https://github.com/obra/superpowers",
-      "updated_at": "2026-12-18T01:26:20Z"
-    },
-    {
-      "full_name": "gofiber/fiber",
-      "name": "gofiber / fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Framework",
-        "API"
-      ],
-      "language": "Go",
-      "color": "#f26e1e",
-      "gained": "+385",
-      "trend_windows": {
-        "3d": {
-          "stars": 418,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 418,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 418,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 40988,
-      "forks": 2251,
-      "url": "https://github.com/gofiber/fiber",
-      "updated_at": "2026-12-17T21:38:51Z"
-    },
-    {
-      "full_name": "Zaneris/passenger",
-      "name": "Zaneris / passenger",
-      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "C#",
-      "color": "#77736b",
-      "gained": "+386",
-      "trend_windows": {
-        "3d": {
-          "stars": 909,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 909,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 909,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 2167,
-      "forks": 152,
-      "url": "https://github.com/Zaneris/passenger",
-      "updated_at": "2026-12-18T01:49:14Z"
-    },
-    {
-      "full_name": "aquasecurity/trivy",
-      "name": "aquasecurity / trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "domains": [
-        "AI/ML",
-        "DevOps"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Go",
-      "color": "#f26e1e",
-      "gained": "+369",
-      "trend_windows": {
-        "3d": {
-          "stars": 417,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 417,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 417,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 40828,
-      "forks": 1082,
-      "url": "https://github.com/aquasecurity/trivy",
-      "updated_at": "2026-12-17T14:50:08Z"
     },
     {
       "full_name": "google-gemini/gemini-skills",
@@ -333,28 +119,241 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+265",
+      "gained": "+718",
       "trend_windows": {
         "3d": {
-          "stars": 265,
+          "stars": 983,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 983,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 983,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 6599,
+      "forks": 679,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "updated_at": "2026-12-18T16:38:38Z"
+    },
+    {
+      "full_name": "obra/superpowers",
+      "name": "obra / superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "Framework"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+712",
+      "trend_windows": {
+        "3d": {
+          "stars": 1871,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2460,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2460,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 340471,
+      "forks": 30300,
+      "url": "https://github.com/obra/superpowers",
+      "updated_at": "2026-12-18T17:52:18Z"
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "name": "Leonxlnx / cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+677",
+      "trend_windows": {
+        "3d": {
+          "stars": 677,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 265,
+          "stars": 677,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 265,
+          "stars": 677,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 6010,
-      "forks": 645,
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "updated_at": "2026-12-17T10:10:29Z"
+      "stars": 4082,
+      "forks": 278,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "updated_at": "2026-12-16T16:54:37Z"
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "name": "aquasecurity / trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+323",
+      "trend_windows": {
+        "3d": {
+          "stars": 740,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 740,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 740,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 41119,
+      "forks": 1090,
+      "url": "https://github.com/aquasecurity/trivy",
+      "updated_at": "2026-12-18T12:14:29Z"
+    },
+    {
+      "full_name": "unitycatalog/unitycatalog",
+      "name": "unitycatalog / unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Java",
+      "color": "#77736b",
+      "gained": "+68",
+      "trend_windows": {
+        "3d": {
+          "stars": 68,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 68,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 68,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 4041,
+      "forks": 758,
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "updated_at": "2026-12-19T01:20:34Z"
+    },
+    {
+      "full_name": "NVIDIA/physicsnemo",
+      "name": "NVIDIA / physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+38",
+      "trend_windows": {
+        "3d": {
+          "stars": 38,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 38,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 38,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 3837,
+      "forks": 892,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "updated_at": "2026-12-19T01:01:53Z"
+    },
+    {
+      "full_name": "php/php-src",
+      "name": "php / php-src",
+      "description": "The PHP Interpreter",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "C",
+      "color": "#77736b",
+      "gained": "+24",
+      "trend_windows": {
+        "3d": {
+          "stars": 24,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 24,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 24,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 41991,
+      "forks": 8564,
+      "url": "https://github.com/php/php-src",
+      "updated_at": "2026-12-18T22:36:40Z"
     }
   ]
 }

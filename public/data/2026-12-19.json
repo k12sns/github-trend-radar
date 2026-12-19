@@ -1,0 +1,359 @@
+{
+  "generated_at": "2026-12-19T02:01:02.540620+00:00",
+  "items": [
+    {
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+1,243",
+      "trend_windows": {
+        "3d": {
+          "stars": 3903,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 5760,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5760,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 352090,
+      "forks": 29851,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-18T14:01:40Z"
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "name": "shanraisshan / claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "HTML",
+      "color": "#77736b",
+      "gained": "+1,184",
+      "trend_windows": {
+        "3d": {
+          "stars": 3202,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3202,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3202,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 73619,
+      "forks": 7146,
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "updated_at": "2026-12-18T06:33:30Z"
+    },
+    {
+      "full_name": "openai/plugins",
+      "name": "openai / plugins",
+      "description": "OpenAI Plugins",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+1,136",
+      "trend_windows": {
+        "3d": {
+          "stars": 3004,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3342,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3342,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 12023,
+      "forks": 1404,
+      "url": "https://github.com/openai/plugins",
+      "updated_at": "2026-12-18T00:03:26Z"
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "name": "google-gemini / gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "SDK"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+718",
+      "trend_windows": {
+        "3d": {
+          "stars": 983,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 983,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 983,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 6599,
+      "forks": 679,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "updated_at": "2026-12-18T16:38:38Z"
+    },
+    {
+      "full_name": "obra/superpowers",
+      "name": "obra / superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "Framework"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+712",
+      "trend_windows": {
+        "3d": {
+          "stars": 1871,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2460,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2460,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 340471,
+      "forks": 30300,
+      "url": "https://github.com/obra/superpowers",
+      "updated_at": "2026-12-18T17:52:18Z"
+    },
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "name": "Leonxlnx / cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+677",
+      "trend_windows": {
+        "3d": {
+          "stars": 677,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 677,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 677,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 4082,
+      "forks": 278,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "updated_at": "2026-12-16T16:54:37Z"
+    },
+    {
+      "full_name": "aquasecurity/trivy",
+      "name": "aquasecurity / trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+323",
+      "trend_windows": {
+        "3d": {
+          "stars": 740,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 740,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 740,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 41119,
+      "forks": 1090,
+      "url": "https://github.com/aquasecurity/trivy",
+      "updated_at": "2026-12-18T12:14:29Z"
+    },
+    {
+      "full_name": "unitycatalog/unitycatalog",
+      "name": "unitycatalog / unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Java",
+      "color": "#77736b",
+      "gained": "+68",
+      "trend_windows": {
+        "3d": {
+          "stars": 68,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 68,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 68,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 4041,
+      "forks": 758,
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "updated_at": "2026-12-19T01:20:34Z"
+    },
+    {
+      "full_name": "NVIDIA/physicsnemo",
+      "name": "NVIDIA / physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+38",
+      "trend_windows": {
+        "3d": {
+          "stars": 38,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 38,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 38,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 3837,
+      "forks": 892,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "updated_at": "2026-12-19T01:01:53Z"
+    },
+    {
+      "full_name": "php/php-src",
+      "name": "php / php-src",
+      "description": "The PHP Interpreter",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "C",
+      "color": "#77736b",
+      "gained": "+24",
+      "trend_windows": {
+        "3d": {
+          "stars": 24,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 24,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 24,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 41991,
+      "forks": 8564,
+      "url": "https://github.com/php/php-src",
+      "updated_at": "2026-12-18T22:36:40Z"
+    }
+  ]
+}
