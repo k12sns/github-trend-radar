@@ -1,0 +1,361 @@
+{
+  "generated_at": "2026-12-20T01:50:59.193316+00:00",
+  "items": [
+    {
+      "full_name": "Leonxlnx/cinetic",
+      "name": "Leonxlnx / cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,319",
+      "trend_windows": {
+        "3d": {
+          "stars": 1996,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1996,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1996,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 5372,
+      "forks": 342,
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "updated_at": "2026-12-19T21:40:49Z"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+1,170",
+      "trend_windows": {
+        "3d": {
+          "stars": 3760,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 6026,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 6930,
+          "observed": 6,
+          "days": 7
+        }
+      },
+      "stars": 353088,
+      "forks": 29930,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-19T13:36:11Z"
+    },
+    {
+      "full_name": "google-gemini/gemini-skills",
+      "name": "google-gemini / gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "SDK"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+464",
+      "trend_windows": {
+        "3d": {
+          "stars": 1447,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1447,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1447,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 7118,
+      "forks": 718,
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "updated_at": "2026-12-18T16:38:38Z"
+    },
+    {
+      "full_name": "google/GNM",
+      "name": "google / GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+351",
+      "trend_windows": {
+        "3d": {
+          "stars": 351,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 351,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 351,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 2990,
+      "forks": 288,
+      "url": "https://github.com/google/GNM",
+      "updated_at": "2026-12-19T22:03:04Z"
+    },
+    {
+      "full_name": "NVIDIA/physicsnemo",
+      "name": "NVIDIA / physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+304",
+      "trend_windows": {
+        "3d": {
+          "stars": 342,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 342,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 342,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 4140,
+      "forks": 908,
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "updated_at": "2026-12-19T18:06:23Z"
+    },
+    {
+      "full_name": "0x4m4/hexstrike-ai",
+      "name": "0x4m4 / hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Se",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent",
+        "API"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+299",
+      "trend_windows": {
+        "3d": {
+          "stars": 299,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 299,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 299,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 15768,
+      "forks": 3269,
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "updated_at": "2026-08-03T14:33:09Z"
+    },
+    {
+      "full_name": "immich-app/immich",
+      "name": "immich-app / immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+165",
+      "trend_windows": {
+        "3d": {
+          "stars": 165,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 165,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 165,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 122345,
+      "forks": 7957,
+      "url": "https://github.com/immich-app/immich",
+      "updated_at": "2026-12-20T00:08:36Z"
+    },
+    {
+      "full_name": "seemoo-lab/openhaystack",
+      "name": "seemoo-lab / openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Swift",
+      "color": "#77736b",
+      "gained": "+128",
+      "trend_windows": {
+        "3d": {
+          "stars": 128,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 128,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 128,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 14974,
+      "forks": 751,
+      "url": "https://github.com/seemoo-lab/openhaystack",
+      "updated_at": "2026-08-17T12:23:59Z"
+    },
+    {
+      "full_name": "sickn33/agentic-awesome-skills",
+      "name": "sickn33 / agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "SDK"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+91",
+      "trend_windows": {
+        "3d": {
+          "stars": 91,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 91,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 91,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 52180,
+      "forks": 7597,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "updated_at": "2026-12-20T00:36:35Z"
+    },
+    {
+      "full_name": "HKUDS/Vibe-Trading",
+      "name": "HKUDS / Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+78",
+      "trend_windows": {
+        "3d": {
+          "stars": 78,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 78,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 78,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 40734,
+      "forks": 6573,
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "updated_at": "2026-12-19T05:01:04Z"
+    }
+  ]
+}
