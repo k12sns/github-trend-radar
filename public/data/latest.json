@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:16:24.513521+00:00",
+  "generated_at": "2026-12-24T03:11:37.360622+00:00",
   "items": [
     {
       "full_name": "NVIDIA/NOCA",
@@ -14,310 +14,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+2,518",
+      "gained": "+2,957",
       "trend_windows": {
         "3d": {
-          "stars": 2518,
-          "observed": 1,
+          "stars": 5475,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 2518,
-          "observed": 1,
+          "stars": 5475,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 2518,
-          "observed": 1,
+          "stars": 5475,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 9088,
-      "forks": 795,
+      "stars": 11285,
+      "forks": 931,
       "url": "https://github.com/NVIDIA/NOCA",
-      "updated_at": "2026-12-23T03:03:46Z"
-    },
-    {
-      "full_name": "google/GNM",
-      "name": "google / GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+2,312",
-      "trend_windows": {
-        "3d": {
-          "stars": 5391,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 5742,
-          "observed": 4,
-          "days": 5
-        },
-        "7d": {
-          "stars": 5742,
-          "observed": 4,
-          "days": 7
-        }
-      },
-      "stars": 8331,
-      "forks": 751,
-      "url": "https://github.com/google/GNM",
-      "updated_at": "2026-12-21T22:18:10Z"
-    },
-    {
-      "full_name": "Leonxlnx/cinetic",
-      "name": "Leonxlnx / cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "domains": [
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+1,949",
-      "trend_windows": {
-        "3d": {
-          "stars": 5244,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 7240,
-          "observed": 5,
-          "days": 5
-        },
-        "7d": {
-          "stars": 7240,
-          "observed": 5,
-          "days": 7
-        }
-      },
-      "stars": 10586,
-      "forks": 656,
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "updated_at": "2026-12-19T21:40:49Z"
-    },
-    {
-      "full_name": "openhackai/OpenHack",
-      "name": "openhackai / OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+1,089",
-      "trend_windows": {
-        "3d": {
-          "stars": 2734,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2734,
-          "observed": 3,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2734,
-          "observed": 3,
-          "days": 7
-        }
-      },
-      "stars": 5095,
-      "forks": 790,
-      "url": "https://github.com/openhackai/OpenHack",
-      "updated_at": "2026-12-22T22:29:38Z"
-    },
-    {
-      "full_name": "NVIDIA/garak",
-      "name": "NVIDIA / garak",
-      "description": "the LLM vulnerability scanner",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+1,025",
-      "trend_windows": {
-        "3d": {
-          "stars": 1703,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1703,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1703,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 12577,
-      "forks": 1879,
-      "url": "https://github.com/NVIDIA/garak",
-      "updated_at": "2026-12-22T20:49:28Z"
-    },
-    {
-      "full_name": "HKUDS/Vibe-Trading",
-      "name": "HKUDS / Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+838",
-      "trend_windows": {
-        "3d": {
-          "stars": 916,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 916,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 916,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 42511,
-      "forks": 6757,
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "updated_at": "2026-12-22T03:34:56Z"
-    },
-    {
-      "full_name": "sickn33/agentic-awesome-skills",
-      "name": "sickn33 / agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "domains": [
-        "AI/ML"
-      ],
-      "roles": [
-        "Agent",
-        "SDK"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+828",
-      "trend_windows": {
-        "3d": {
-          "stars": 2194,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2285,
-          "observed": 4,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2285,
-          "observed": 4,
-          "days": 7
-        }
-      },
-      "stars": 54255,
-      "forks": 7777,
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "updated_at": "2026-12-23T01:33:12Z"
-    },
-    {
-      "full_name": "deepseek-ai/3FS",
-      "name": "deepseek-ai / 3FS",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "C++",
-      "color": "#b23ad5",
-      "gained": "+568",
-      "trend_windows": {
-        "3d": {
-          "stars": 964,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 964,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 964,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 12205,
-      "forks": 1293,
-      "url": "https://github.com/deepseek-ai/3FS",
-      "updated_at": "2026-12-21T10:01:44Z"
-    },
-    {
-      "full_name": "google-research/harness2",
-      "name": "google-research / harness2",
-      "description": "Python 프로젝트입니다.",
-      "domains": [
-        "Developer Tools"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "Python",
-      "color": "#f5b414",
-      "gained": "+510",
-      "trend_windows": {
-        "3d": {
-          "stars": 862,
-          "observed": 2,
-          "days": 3
-        },
-        "5d": {
-          "stars": 862,
-          "observed": 2,
-          "days": 5
-        },
-        "7d": {
-          "stars": 862,
-          "observed": 2,
-          "days": 7
-        }
-      },
-      "stars": 32536,
-      "forks": 3212,
-      "url": "https://github.com/google-research/harness2",
-      "updated_at": "2026-11-02T02:17:27Z"
+      "updated_at": "2026-12-23T04:48:08Z"
     },
     {
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -332,28 +50,315 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+432",
+      "gained": "+1,249",
       "trend_windows": {
         "3d": {
-          "stars": 432,
+          "stars": 1681,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1681,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1681,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 168674,
+      "forks": 17615,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "updated_at": "2026-12-23T16:04:40Z"
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "name": "kalil0321 / reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "CLI",
+        "API"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+851",
+      "trend_windows": {
+        "3d": {
+          "stars": 851,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 432,
+          "stars": 851,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 432,
+          "stars": 851,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 167477,
-      "forks": 17512,
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "updated_at": "2026-12-23T01:04:31Z"
+      "stars": 8754,
+      "forks": 869,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "updated_at": "2026-12-23T04:26:08Z"
+    },
+    {
+      "full_name": "ruvnet/RuView",
+      "name": "ruvnet / RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+649",
+      "trend_windows": {
+        "3d": {
+          "stars": 649,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 649,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 649,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 110117,
+      "forks": 14185,
+      "url": "https://github.com/ruvnet/RuView",
+      "updated_at": "2026-12-24T00:21:57Z"
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "name": "earendil-works / pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent",
+        "CLI"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+526",
+      "trend_windows": {
+        "3d": {
+          "stars": 526,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 526,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 526,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 129025,
+      "forks": 16769,
+      "url": "https://github.com/earendil-works/pi",
+      "updated_at": "2026-12-23T23:36:24Z"
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "name": "alibaba / open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), Ope",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+414",
+      "trend_windows": {
+        "3d": {
+          "stars": 414,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 414,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 414,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 60443,
+      "forks": 4682,
+      "url": "https://github.com/alibaba/open-code-review",
+      "updated_at": "2026-12-23T12:09:16Z"
+    },
+    {
+      "full_name": "n8n-io/n8n",
+      "name": "n8n-io / n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework",
+        "CLI"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+139",
+      "trend_windows": {
+        "3d": {
+          "stars": 139,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 139,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 139,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 215179,
+      "forks": 61970,
+      "url": "https://github.com/n8n-io/n8n",
+      "updated_at": "2026-12-24T02:50:49Z"
+    },
+    {
+      "full_name": "vllm-project/vllm",
+      "name": "vllm-project / vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+55",
+      "trend_windows": {
+        "3d": {
+          "stars": 55,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 55,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 55,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 99443,
+      "forks": 26726,
+      "url": "https://github.com/vllm-project/vllm",
+      "updated_at": "2026-12-24T03:07:16Z"
+    },
+    {
+      "full_name": "golang/go",
+      "name": "golang / go",
+      "description": "The Go programming language",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+45",
+      "trend_windows": {
+        "3d": {
+          "stars": 45,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 45,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 45,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 138418,
+      "forks": 19612,
+      "url": "https://github.com/golang/go",
+      "updated_at": "2026-12-23T21:30:53Z"
+    },
+    {
+      "full_name": "appwrite/appwrite",
+      "name": "appwrite / appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "domains": [
+        "Database",
+        "DevOps"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+34",
+      "trend_windows": {
+        "3d": {
+          "stars": 34,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 34,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 34,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 59250,
+      "forks": 5941,
+      "url": "https://github.com/appwrite/appwrite",
+      "updated_at": "2026-12-24T03:11:15Z"
     }
   ]
 }
