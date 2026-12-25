@@ -1,0 +1,363 @@
+{
+  "generated_at": "2026-12-25T03:01:11.048831+00:00",
+  "items": [
+    {
+      "full_name": "NVIDIA/NOCA",
+      "name": "NVIDIA / NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,669",
+      "trend_windows": {
+        "3d": {
+          "stars": 7144,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 7144,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 7144,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 12402,
+      "forks": 1052,
+      "url": "https://github.com/NVIDIA/NOCA",
+      "updated_at": "2026-12-23T04:48:08Z"
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,251",
+      "trend_windows": {
+        "3d": {
+          "stars": 2932,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2932,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2932,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 170243,
+      "forks": 17739,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "updated_at": "2026-12-25T01:04:52Z"
+    },
+    {
+      "full_name": "pingdotgg/t3code",
+      "name": "pingdotgg / t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,051",
+      "trend_windows": {
+        "3d": {
+          "stars": 1051,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1051,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1051,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 111114,
+      "forks": 18369,
+      "url": "https://github.com/pingdotgg/t3code",
+      "updated_at": "2026-12-25T03:00:04Z"
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "name": "kalil0321 / reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "CLI",
+        "API"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+986",
+      "trend_windows": {
+        "3d": {
+          "stars": 1837,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1837,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1837,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 10192,
+      "forks": 953,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "updated_at": "2026-12-24T21:03:44Z"
+    },
+    {
+      "full_name": "google-gemini/demolab",
+      "name": "google-gemini / demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+560",
+      "trend_windows": {
+        "3d": {
+          "stars": 560,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 560,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 560,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 9487,
+      "forks": 596,
+      "url": "https://github.com/google-gemini/demolab",
+      "updated_at": "2026-12-24T15:00:21Z"
+    },
+    {
+      "full_name": "hacksider/Deep-Live-Cam",
+      "name": "hacksider / Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+450",
+      "trend_windows": {
+        "3d": {
+          "stars": 450,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 450,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 450,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 102006,
+      "forks": 14851,
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "updated_at": "2026-12-20T02:03:05Z"
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "name": "alibaba / open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), Ope",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+444",
+      "trend_windows": {
+        "3d": {
+          "stars": 858,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 858,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 858,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 60896,
+      "forks": 4708,
+      "url": "https://github.com/alibaba/open-code-review",
+      "updated_at": "2026-12-24T13:13:27Z"
+    },
+    {
+      "full_name": "anthropics/sandbox-runtime",
+      "name": "anthropics / sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+435",
+      "trend_windows": {
+        "3d": {
+          "stars": 435,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 435,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 435,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 8424,
+      "forks": 760,
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "updated_at": "2026-12-23T00:29:25Z"
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "name": "earendil-works / pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent",
+        "CLI"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+422",
+      "trend_windows": {
+        "3d": {
+          "stars": 948,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 948,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 948,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 129449,
+      "forks": 16820,
+      "url": "https://github.com/earendil-works/pi",
+      "updated_at": "2026-12-25T02:31:29Z"
+    },
+    {
+      "full_name": "anthropics/skills",
+      "name": "anthropics / skills",
+      "description": "Public repository for Agent Skills",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+414",
+      "trend_windows": {
+        "3d": {
+          "stars": 414,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 414,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 414,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 211947,
+      "forks": 24705,
+      "url": "https://github.com/anthropics/skills",
+      "updated_at": "2026-12-22T19:50:01Z"
+    }
+  ]
+}
