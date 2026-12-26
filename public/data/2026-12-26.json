@@ -1,0 +1,362 @@
+{
+  "generated_at": "2026-12-26T02:55:56.046847+00:00",
+  "items": [
+    {
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "name": "ccch1mneyyy / dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "Dart",
+      "color": "#77736b",
+      "gained": "+2,375",
+      "trend_windows": {
+        "3d": {
+          "stars": 2375,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2375,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2375,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 77869,
+      "forks": 3235,
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "updated_at": "2026-12-24T19:10:15Z"
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,962",
+      "trend_windows": {
+        "3d": {
+          "stars": 4462,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4894,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4894,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 171880,
+      "forks": 17876,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "updated_at": "2026-12-26T01:07:16Z"
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "name": "kalil0321 / reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "CLI",
+        "API"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,504",
+      "trend_windows": {
+        "3d": {
+          "stars": 3341,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3341,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3341,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 11654,
+      "forks": 1073,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "updated_at": "2026-12-25T23:09:28Z"
+    },
+    {
+      "full_name": "pingdotgg/t3code",
+      "name": "pingdotgg / t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,281",
+      "trend_windows": {
+        "3d": {
+          "stars": 2332,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2332,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2332,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 112367,
+      "forks": 18510,
+      "url": "https://github.com/pingdotgg/t3code",
+      "updated_at": "2026-12-26T02:55:35Z"
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "name": "Thysrael / Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+950",
+      "trend_windows": {
+        "3d": {
+          "stars": 950,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 950,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 950,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 18239,
+      "forks": 2576,
+      "url": "https://github.com/Thysrael/Horizon",
+      "updated_at": "2026-12-25T23:24:58Z"
+    },
+    {
+      "full_name": "google-gemini/demolab",
+      "name": "google-gemini / demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+870",
+      "trend_windows": {
+        "3d": {
+          "stars": 1430,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1430,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1430,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 10247,
+      "forks": 637,
+      "url": "https://github.com/google-gemini/demolab",
+      "updated_at": "2026-12-24T15:00:21Z"
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "name": "alibaba / open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), Ope",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+469",
+      "trend_windows": {
+        "3d": {
+          "stars": 1327,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1327,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1327,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 61307,
+      "forks": 4740,
+      "url": "https://github.com/alibaba/open-code-review",
+      "updated_at": "2026-12-25T15:47:01Z"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "name": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+354",
+      "trend_windows": {
+        "3d": {
+          "stars": 354,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 354,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 354,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 26083,
+      "forks": 1713,
+      "url": "https://github.com/thesysdev/openui",
+      "updated_at": "2026-12-25T11:21:53Z"
+    },
+    {
+      "full_name": "armanlife/arman-vpn-client",
+      "name": "armanlife / arman-vpn-client",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+340",
+      "trend_windows": {
+        "3d": {
+          "stars": 340,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 340,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 340,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 2523,
+      "forks": 160,
+      "url": "https://github.com/armanlife/arman-vpn-client",
+      "updated_at": "2026-12-22T19:14:34Z"
+    },
+    {
+      "full_name": "pydantic/monty",
+      "name": "pydantic / monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+294",
+      "trend_windows": {
+        "3d": {
+          "stars": 294,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 294,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 294,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 10254,
+      "forks": 605,
+      "url": "https://github.com/pydantic/monty",
+      "updated_at": "2026-12-25T09:08:32Z"
+    }
+  ]
+}
