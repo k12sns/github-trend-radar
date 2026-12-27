@@ -1,0 +1,362 @@
+{
+  "generated_at": "2026-12-27T02:29:18.770996+00:00",
+  "items": [
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "name": "kalil0321 / reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "CLI",
+        "API"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,380",
+      "trend_windows": {
+        "3d": {
+          "stars": 3870,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4721,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4721,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 12998,
+      "forks": 1194,
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "updated_at": "2026-12-26T21:10:08Z"
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,299",
+      "trend_windows": {
+        "3d": {
+          "stars": 4512,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 6193,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 6193,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 173063,
+      "forks": 17956,
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "updated_at": "2026-12-26T16:07:47Z"
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "name": "Thysrael / Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,276",
+      "trend_windows": {
+        "3d": {
+          "stars": 2226,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2226,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2226,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 19706,
+      "forks": 2717,
+      "url": "https://github.com/Thysrael/Horizon",
+      "updated_at": "2026-12-27T01:52:40Z"
+    },
+    {
+      "full_name": "thesysdev/openui",
+      "name": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+938",
+      "trend_windows": {
+        "3d": {
+          "stars": 1292,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1292,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1292,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 26869,
+      "forks": 1752,
+      "url": "https://github.com/thesysdev/openui",
+      "updated_at": "2026-12-26T17:32:56Z"
+    },
+    {
+      "full_name": "RxinnotRstar/Rxinns-video-museum",
+      "name": "RxinnotRstar / Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+930",
+      "trend_windows": {
+        "3d": {
+          "stars": 930,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 930,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 930,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 6350,
+      "forks": 391,
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "updated_at": "2026-12-26T00:30:47Z"
+    },
+    {
+      "full_name": "future-agi/future-agi",
+      "name": "future-agi / future-agi",
+      "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "domains": [
+        "AI/ML",
+        "Observability"
+      ],
+      "roles": [
+        "Agent",
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+906",
+      "trend_windows": {
+        "3d": {
+          "stars": 906,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 906,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 906,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 6519,
+      "forks": 802,
+      "url": "https://github.com/future-agi/future-agi",
+      "updated_at": "2026-12-27T02:28:49Z"
+    },
+    {
+      "full_name": "google-gemini/demolab",
+      "name": "google-gemini / demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+740",
+      "trend_windows": {
+        "3d": {
+          "stars": 2170,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2170,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2170,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 10812,
+      "forks": 666,
+      "url": "https://github.com/google-gemini/demolab",
+      "updated_at": "2026-12-24T15:00:21Z"
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "name": "0x0funky / agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+512",
+      "trend_windows": {
+        "3d": {
+          "stars": 512,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 512,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 512,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 8089,
+      "forks": 772,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "updated_at": "2026-12-26T01:12:57Z"
+    },
+    {
+      "full_name": "alibaba/open-code-review",
+      "name": "alibaba / open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), Ope",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+433",
+      "trend_windows": {
+        "3d": {
+          "stars": 1346,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1760,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1760,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 61934,
+      "forks": 4797,
+      "url": "https://github.com/alibaba/open-code-review",
+      "updated_at": "2026-12-25T15:47:01Z"
+    },
+    {
+      "full_name": "anthropics/claude-code-action",
+      "name": "anthropics / claude-code-action",
+      "description": "TypeScript 프로젝트입니다.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+253",
+      "trend_windows": {
+        "3d": {
+          "stars": 253,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 253,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 253,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 11039,
+      "forks": 2422,
+      "url": "https://github.com/anthropics/claude-code-action",
+      "updated_at": "2026-12-24T04:04:43Z"
+    }
+  ]
+}
