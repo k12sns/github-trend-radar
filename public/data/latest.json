@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:47:28.710144+00:00",
+  "generated_at": "2026-12-29T04:37:19.259179+00:00",
   "items": [
     {
       "full_name": "Panniantong/Agent-Reach",
@@ -14,33 +14,33 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,913",
+      "gained": "+2,232",
       "trend_windows": {
         "3d": {
-          "stars": 1913,
-          "observed": 1,
+          "stars": 4145,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 1913,
-          "observed": 1,
+          "stars": 4145,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 1913,
-          "observed": 1,
+          "stars": 4145,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 126972,
-      "forks": 11490,
+      "stars": 128953,
+      "forks": 11620,
       "url": "https://github.com/Panniantong/Agent-Reach",
-      "updated_at": "2026-12-24T13:38:02Z"
+      "updated_at": "2026-12-28T09:25:09Z"
     },
     {
       "full_name": "Thysrael/Horizon",
       "name": "Thysrael / Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "domains": [
         "AI/ML"
       ],
@@ -49,68 +49,33 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+1,579",
+      "gained": "+1,853",
       "trend_windows": {
         "3d": {
-          "stars": 3805,
+          "stars": 4708,
           "observed": 3,
           "days": 3
         },
         "5d": {
-          "stars": 3805,
-          "observed": 3,
+          "stars": 5658,
+          "observed": 4,
           "days": 5
         },
         "7d": {
-          "stars": 3805,
-          "observed": 3,
+          "stars": 5658,
+          "observed": 4,
           "days": 7
         }
       },
-      "stars": 21265,
-      "forks": 2850,
+      "stars": 22887,
+      "forks": 2985,
       "url": "https://github.com/Thysrael/Horizon",
-      "updated_at": "2026-12-28T02:41:47Z"
+      "updated_at": "2026-12-29T00:02:40Z"
     },
     {
-      "full_name": "HeyPuter/everything",
-      "name": "HeyPuter / everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "domains": [
-        "UI/UX"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+1,529",
-      "trend_windows": {
-        "3d": {
-          "stars": 1529,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 1529,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 1529,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 14749,
-      "forks": 1495,
-      "url": "https://github.com/HeyPuter/everything",
-      "updated_at": "2026-12-18T00:54:12Z"
-    },
-    {
-      "full_name": "opendatalab/MinerU",
-      "name": "opendatalab / MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "full_name": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "domains": [
         "AI/ML"
       ],
@@ -119,28 +84,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+963",
+      "gained": "+1,546",
       "trend_windows": {
         "3d": {
-          "stars": 963,
+          "stars": 1546,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 963,
+          "stars": 1546,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 963,
+          "stars": 1546,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 87321,
-      "forks": 7117,
-      "url": "https://github.com/opendatalab/MinerU",
-      "updated_at": "2026-12-28T01:27:24Z"
+      "stars": 28592,
+      "forks": 5023,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "updated_at": "2026-12-29T04:31:38Z"
     },
     {
       "full_name": "0x0funky/agent-sprite-forge",
@@ -154,28 +119,99 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+770",
+      "gained": "+1,492",
       "trend_windows": {
         "3d": {
-          "stars": 1282,
+          "stars": 2774,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2774,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2774,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 11253,
+      "forks": 948,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "updated_at": "2026-12-28T13:38:02Z"
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "name": "opendatalab / MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,071",
+      "trend_windows": {
+        "3d": {
+          "stars": 2034,
           "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 1282,
+          "stars": 2034,
           "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 1282,
+          "stars": 2034,
           "observed": 2,
           "days": 7
         }
       },
-      "stars": 9209,
-      "forks": 829,
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "updated_at": "2026-12-27T16:57:19Z"
+      "stars": 88529,
+      "forks": 7172,
+      "url": "https://github.com/opendatalab/MinerU",
+      "updated_at": "2026-12-29T03:28:04Z"
+    },
+    {
+      "full_name": "lusor-ai/lusor",
+      "name": "lusor-ai / lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "domains": [
+        "AI/ML",
+        "DevOps"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+920",
+      "trend_windows": {
+        "3d": {
+          "stars": 920,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 920,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 920,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 2744,
+      "forks": 409,
+      "url": "https://github.com/lusor-ai/lusor",
+      "updated_at": "2026-12-29T03:59:26Z"
     },
     {
       "full_name": "sergebulaev/linkedin-skills",
@@ -190,28 +226,64 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+675",
+      "gained": "+910",
       "trend_windows": {
         "3d": {
-          "stars": 675,
+          "stars": 1585,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1585,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1585,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 9060,
+      "forks": 1202,
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "updated_at": "2026-12-23T18:12:59Z"
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "name": "thisnick / agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "CLI"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+841",
+      "trend_windows": {
+        "3d": {
+          "stars": 841,
           "observed": 1,
           "days": 3
         },
         "5d": {
-          "stars": 675,
+          "stars": 841,
           "observed": 1,
           "days": 5
         },
         "7d": {
-          "stars": 675,
+          "stars": 841,
           "observed": 1,
           "days": 7
         }
       },
-      "stars": 8152,
-      "forks": 1159,
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "updated_at": "2026-12-23T18:12:59Z"
+      "stars": 4026,
+      "forks": 1742,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "updated_at": "2026-12-28T11:16:17Z"
     },
     {
       "full_name": "google/or-tools",
@@ -225,64 +297,28 @@
       ],
       "language": "C++",
       "color": "#b23ad5",
-      "gained": "+649",
+      "gained": "+605",
       "trend_windows": {
         "3d": {
-          "stars": 649,
-          "observed": 1,
+          "stars": 1254,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 649,
-          "observed": 1,
+          "stars": 1254,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 649,
-          "observed": 1,
+          "stars": 1254,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 16029,
-      "forks": 2761,
+      "stars": 16639,
+      "forks": 2799,
       "url": "https://github.com/google/or-tools",
-      "updated_at": "2026-12-27T18:02:42Z"
-    },
-    {
-      "full_name": "google-gemini/demolab",
-      "name": "google-gemini / demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "domains": [
-        "AI/ML",
-        "UI/UX"
-      ],
-      "roles": [
-        "Framework"
-      ],
-      "language": "JavaScript",
-      "color": "#f5b414",
-      "gained": "+504",
-      "trend_windows": {
-        "3d": {
-          "stars": 2114,
-          "observed": 3,
-          "days": 3
-        },
-        "5d": {
-          "stars": 2674,
-          "observed": 4,
-          "days": 5
-        },
-        "7d": {
-          "stars": 2674,
-          "observed": 4,
-          "days": 7
-        }
-      },
-      "stars": 11362,
-      "forks": 701,
-      "url": "https://github.com/google-gemini/demolab",
-      "updated_at": "2026-12-24T15:00:21Z"
+      "updated_at": "2026-12-28T17:20:20Z"
     },
     {
       "full_name": "yushui2022/Moltskin-Browser",
@@ -298,63 +334,28 @@
       ],
       "language": "Python",
       "color": "#f5b414",
-      "gained": "+227",
+      "gained": "+532",
       "trend_windows": {
         "3d": {
-          "stars": 227,
-          "observed": 1,
+          "stars": 759,
+          "observed": 2,
           "days": 3
         },
         "5d": {
-          "stars": 227,
-          "observed": 1,
+          "stars": 759,
+          "observed": 2,
           "days": 5
         },
         "7d": {
-          "stars": 227,
-          "observed": 1,
+          "stars": 759,
+          "observed": 2,
           "days": 7
         }
       },
-      "stars": 1245,
-      "forks": 238,
+      "stars": 1809,
+      "forks": 293,
       "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "updated_at": "2026-12-27T14:59:04Z"
-    },
-    {
-      "full_name": "agegr/pi-web",
-      "name": "agegr / pi-web",
-      "description": "Web UI for the pi coding agent",
-      "domains": [
-        "UI/UX"
-      ],
-      "roles": [
-        "Agent"
-      ],
-      "language": "TypeScript",
-      "color": "#4778d7",
-      "gained": "+200",
-      "trend_windows": {
-        "3d": {
-          "stars": 200,
-          "observed": 1,
-          "days": 3
-        },
-        "5d": {
-          "stars": 200,
-          "observed": 1,
-          "days": 5
-        },
-        "7d": {
-          "stars": 200,
-          "observed": 1,
-          "days": 7
-        }
-      },
-      "stars": 9569,
-      "forks": 1449,
-      "url": "https://github.com/agegr/pi-web",
-      "updated_at": "2026-12-27T15:44:28Z"
+      "updated_at": "2026-12-29T04:03:50Z"
     }
   ]
 }
