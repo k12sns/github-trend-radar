@@ -1,0 +1,359 @@
+{
+  "generated_at": "2026-12-30T03:27:51.812252+00:00",
+  "items": [
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+2,508",
+      "trend_windows": {
+        "3d": {
+          "stars": 4054,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4054,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4054,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 30619,
+      "forks": 5381,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "updated_at": "2026-12-30T03:02:12Z"
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "name": "0x0funky / agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+2,086",
+      "trend_windows": {
+        "3d": {
+          "stars": 4348,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4860,
+          "observed": 4,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4860,
+          "observed": 4,
+          "days": 7
+        }
+      },
+      "stars": 13356,
+      "forks": 1093,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "updated_at": "2026-12-29T21:19:52Z"
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "name": "thisnick / agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "CLI"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,877",
+      "trend_windows": {
+        "3d": {
+          "stars": 2718,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2718,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2718,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 5303,
+      "forks": 2175,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "updated_at": "2026-12-28T11:16:17Z"
+    },
+    {
+      "full_name": "Panniantong/Agent-Reach",
+      "name": "Panniantong / Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,676",
+      "trend_windows": {
+        "3d": {
+          "stars": 5821,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 5821,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 5821,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 130468,
+      "forks": 11710,
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "updated_at": "2026-12-28T09:25:09Z"
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "name": "Thysrael / Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,197",
+      "trend_windows": {
+        "3d": {
+          "stars": 4629,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 6855,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 6855,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 23962,
+      "forks": 3091,
+      "url": "https://github.com/Thysrael/Horizon",
+      "updated_at": "2026-12-30T00:01:23Z"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+1,134",
+      "trend_windows": {
+        "3d": {
+          "stars": 1134,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1134,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1134,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 361035,
+      "forks": 30553,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-28T16:13:44Z"
+    },
+    {
+      "full_name": "HeyPuter/everything",
+      "name": "HeyPuter / everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+692",
+      "trend_windows": {
+        "3d": {
+          "stars": 2221,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2221,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2221,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 17761,
+      "forks": 1704,
+      "url": "https://github.com/HeyPuter/everything",
+      "updated_at": "2026-12-18T00:54:12Z"
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "name": "pbakaus / impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+561",
+      "trend_windows": {
+        "3d": {
+          "stars": 561,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 561,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 561,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 133154,
+      "forks": 8158,
+      "url": "https://github.com/pbakaus/impeccable",
+      "updated_at": "2026-12-29T15:40:39Z"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "name": "NousResearch / hermes-agent",
+      "description": "The agent that grows with you",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+390",
+      "trend_windows": {
+        "3d": {
+          "stars": 390,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 390,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 390,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 277598,
+      "forks": 63840,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "updated_at": "2026-12-30T03:27:55Z"
+    },
+    {
+      "full_name": "shinyobjectz/raea",
+      "name": "shinyobjectz / raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+295",
+      "trend_windows": {
+        "3d": {
+          "stars": 295,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 295,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 295,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 8023,
+      "forks": 606,
+      "url": "https://github.com/shinyobjectz/raea",
+      "updated_at": "2026-12-30T03:03:32Z"
+    }
+  ]
+}
