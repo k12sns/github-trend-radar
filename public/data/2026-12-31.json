@@ -1,0 +1,357 @@
+{
+  "generated_at": "2026-12-31T03:39:31.715602+00:00",
+  "items": [
+    {
+      "full_name": "cursor/plugins",
+      "name": "cursor / plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Plugin"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+2,574",
+      "trend_windows": {
+        "3d": {
+          "stars": 2574,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2574,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2574,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 32984,
+      "forks": 3496,
+      "url": "https://github.com/cursor/plugins",
+      "updated_at": "2026-12-31T02:13:58Z"
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "name": "0x0funky / agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+2,326",
+      "trend_windows": {
+        "3d": {
+          "stars": 5904,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 7186,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 7186,
+          "observed": 5,
+          "days": 7
+        }
+      },
+      "stars": 14974,
+      "forks": 1202,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "updated_at": "2026-12-29T21:19:52Z"
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "name": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+2,052",
+      "trend_windows": {
+        "3d": {
+          "stars": 6106,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 6106,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 6106,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 32279,
+      "forks": 5679,
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "updated_at": "2026-12-31T03:39:05Z"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+1,689",
+      "trend_windows": {
+        "3d": {
+          "stars": 2823,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2823,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2823,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 362580,
+      "forks": 30659,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-28T16:13:44Z"
+    },
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "name": "physicsdolphin / nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on ",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,170",
+      "trend_windows": {
+        "3d": {
+          "stars": 1170,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1170,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1170,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 6158,
+      "forks": 470,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "updated_at": "2026-12-31T03:20:36Z"
+    },
+    {
+      "full_name": "togg53192-cmd/jailbreaks",
+      "name": "togg53192-cmd / jailbreaks",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Other",
+      "color": "#77736b",
+      "gained": "+1,164",
+      "trend_windows": {
+        "3d": {
+          "stars": 1164,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1164,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1164,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 33144,
+      "forks": 6836,
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "updated_at": "2026-12-26T10:21:38Z"
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "name": "pbakaus / impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,065",
+      "trend_windows": {
+        "3d": {
+          "stars": 1626,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1626,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1626,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 134143,
+      "forks": 8209,
+      "url": "https://github.com/pbakaus/impeccable",
+      "updated_at": "2026-12-29T15:40:39Z"
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "name": "thisnick / agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "HTML",
+      "color": "#77736b",
+      "gained": "+1,024",
+      "trend_windows": {
+        "3d": {
+          "stars": 3742,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3742,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3742,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 5788,
+      "forks": 2347,
+      "url": "https://github.com/thisnick/agent-wechat",
+      "updated_at": "2026-12-30T10:06:42Z"
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "name": "NousResearch / hermes-agent",
+      "description": "The agent that grows with you",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+776",
+      "trend_windows": {
+        "3d": {
+          "stars": 1166,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1166,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1166,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 278312,
+      "forks": 63961,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "updated_at": "2026-12-31T03:37:55Z"
+    },
+    {
+      "full_name": "infiniflow/ragflow",
+      "name": "infiniflow / ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "domains": [
+        "AI/ML",
+        "Database"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+635",
+      "trend_windows": {
+        "3d": {
+          "stars": 635,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 635,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 635,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 97282,
+      "forks": 11921,
+      "url": "https://github.com/infiniflow/ragflow",
+      "updated_at": "2026-12-31T03:36:58Z"
+    }
+  ]
+}
