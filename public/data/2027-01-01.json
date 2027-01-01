@@ -1,0 +1,300 @@
+{
+  "generated_at": "2027-01-01T03:44:43.634452+00:00",
+  "items": [
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "name": "physicsdolphin / nv-uefi-unlocker",
+      "description": "UEFI 사전 드라이버 단계에서 NVIDIA GPU의 텐서 코어 등 잠금 기능을 해제하는 Rust 기반 도구로, VBIOS 플래싱 없이 부팅 시 자동 적용되고 종료 시 원상 복구됩니다.",
+      "domains": [
+        "Infrastructure",
+        "Developer Tools"
+      ],
+      "roles": [
+        "CLI",
+        "Automation"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,774",
+      "trend_windows": {
+        "3d": {
+          "stars": 2944,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2944,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2944,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 7932,
+      "forks": 560,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "updated_at": "2027-01-01T03:00:44Z"
+    },
+    {
+      "full_name": "0x0funky/agent-sprite-forge",
+      "name": "0x0funky / agent-sprite-forge",
+      "description": "AI 에이전트가 요청을 받아 2D 게임 아트(캐릭터, 맵, 애니메이션)를 자동 생성해 주는 파이썬 기반 스프라이트 포지 도구입니다.",
+      "domains": [
+        "AI/ML",
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "Plugin"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+1,260",
+      "trend_windows": {
+        "3d": {
+          "stars": 5672,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 7934,
+          "observed": 5,
+          "days": 5
+        },
+        "7d": {
+          "stars": 8446,
+          "observed": 6,
+          "days": 7
+        }
+      },
+      "stars": 16053,
+      "forks": 1304,
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "updated_at": "2026-12-31T19:33:36Z"
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "name": "firecrawl / firecrawl",
+      "description": "에이전트가 웹을 검색·스크래핑해 깨끗한 마크다운이나 구조화 데이터로 변환해 주는 지식 인프라로, 로컬·클라우드·셀프호스팅 모두 지원합니다.",
+      "domains": [
+        "Data",
+        "Developer Tools"
+      ],
+      "roles": [
+        "API",
+        "SDK"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+1,189",
+      "trend_windows": {
+        "3d": {
+          "stars": 1189,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 1189,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 1189,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 227463,
+      "forks": 11861,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "updated_at": "2026-12-31T20:42:32Z"
+    },
+    {
+      "full_name": "opendatalab/MinerU",
+      "name": "opendatalab / MinerU",
+      "description": "PDF, 오피스, 이미지 등 복잡한 문서를 LLM이 바로 쓸 수 있는 마크다운·JSON으로 변환하고 표·수식·그림까지 추출하는 파이썬 문서 파서입니다.",
+      "domains": [
+        "Data",
+        "AI/ML"
+      ],
+      "roles": [
+        "Automation"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+968",
+      "trend_windows": {
+        "3d": {
+          "stars": 3002,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3002,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3002,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 90667,
+      "forks": 7276,
+      "url": "https://github.com/opendatalab/MinerU",
+      "updated_at": "2027-01-01T03:23:47Z"
+    },
+    {
+      "full_name": "bytedance/deer-flow",
+      "name": "bytedance / deer-flow",
+      "description": "샌드박스·메모리·서브에이전트·스킬을 조합해 장시간 자율 수행이 가능한 슈퍼 에이전트 하네스로, 연구·코딩·콘텐츠 생성을 자동화합니다.",
+      "domains": [
+        "AI/ML",
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework",
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+376",
+      "trend_windows": {
+        "3d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 376,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 88356,
+      "forks": 12657,
+      "url": "https://github.com/bytedance/deer-flow",
+      "updated_at": "2027-01-01T03:39:54Z"
+    },
+    {
+      "full_name": "shinyobjectz/raea",
+      "name": "shinyobjectz / raea",
+      "description": "AI 에이전트가 지시하면 로컬 GPU에서 비디오·모션그래픽·3D·게임을 실시간 렌더링해 주는 타입스크립트 기반 렌더링 엔진입니다.",
+      "domains": [
+        "Web",
+        "AI/ML"
+      ],
+      "roles": [
+        "Runtime",
+        "CLI"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+318",
+      "trend_windows": {
+        "3d": {
+          "stars": 613,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 613,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 613,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 9686,
+      "forks": 692,
+      "url": "https://github.com/shinyobjectz/raea",
+      "updated_at": "2026-12-31T22:55:41Z"
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "name": "KeygraphHQ / shannon",
+      "description": "소스코드를 분석해 공격 벡터를 찾고 실제 익스플로잇으로 취약점을 입증하는 자율형 AI 웹·API 침투 테스트 도구입니다.",
+      "domains": [
+        "Security",
+        "Developer Tools"
+      ],
+      "roles": [
+        "Agent",
+        "Automation"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+207",
+      "trend_windows": {
+        "3d": {
+          "stars": 207,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 207,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 207,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 56051,
+      "forks": 6616,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "updated_at": "2026-12-30T20:22:47Z"
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "name": "soxoj / maigret",
+      "description": "사용자명 하나만으로 3만 개 사이트에서 계정 존재 여부를 조회하고 공개 정보를 수집해 도시에 자동 생성하는 파이썬 OSINT 프레임워크입니다.",
+      "domains": [
+        "Security",
+        "Data"
+      ],
+      "roles": [
+        "CLI",
+        "Automation"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+152",
+      "trend_windows": {
+        "3d": {
+          "stars": 152,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 152,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 152,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 43023,
+      "forks": 3579,
+      "url": "https://github.com/soxoj/maigret",
+      "updated_at": "2026-12-31T11:01:45Z"
+    }
+  ]
+}
