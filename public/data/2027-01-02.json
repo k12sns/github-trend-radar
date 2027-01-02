@@ -1,0 +1,363 @@
+{
+  "generated_at": "2027-01-02T03:22:21.334436+00:00",
+  "items": [
+    {
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "name": "physicsdolphin / nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on ",
+      "domains": [
+        "UI/UX"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Rust",
+      "color": "#4778d7",
+      "gained": "+1,564",
+      "trend_windows": {
+        "3d": {
+          "stars": 4508,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 4508,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 4508,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 9775,
+      "forks": 657,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "updated_at": "2027-01-01T20:25:42Z"
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "name": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Shell",
+      "color": "#77736b",
+      "gained": "+1,051",
+      "trend_windows": {
+        "3d": {
+          "stars": 3874,
+          "observed": 3,
+          "days": 3
+        },
+        "5d": {
+          "stars": 3874,
+          "observed": 3,
+          "days": 5
+        },
+        "7d": {
+          "stars": 3874,
+          "observed": 3,
+          "days": 7
+        }
+      },
+      "stars": 364994,
+      "forks": 30858,
+      "url": "https://github.com/mattpocock/skills",
+      "updated_at": "2026-12-28T16:13:44Z"
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "name": "firecrawl / firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "SDK"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+909",
+      "trend_windows": {
+        "3d": {
+          "stars": 2098,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 2098,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 2098,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 228441,
+      "forks": 11928,
+      "url": "https://github.com/firecrawl/firecrawl",
+      "updated_at": "2027-01-02T01:28:41Z"
+    },
+    {
+      "full_name": "soxoj/maigret",
+      "name": "soxoj / maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Framework",
+        "CLI"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+684",
+      "trend_windows": {
+        "3d": {
+          "stars": 836,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 836,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 836,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 43834,
+      "forks": 3632,
+      "url": "https://github.com/soxoj/maigret",
+      "updated_at": "2027-01-01T17:16:49Z"
+    },
+    {
+      "full_name": "KeygraphHQ/shannon",
+      "name": "KeygraphHQ / shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "domains": [
+        "AI/ML",
+        "Database"
+      ],
+      "roles": [
+        "API"
+      ],
+      "language": "TypeScript",
+      "color": "#4778d7",
+      "gained": "+444",
+      "trend_windows": {
+        "3d": {
+          "stars": 651,
+          "observed": 2,
+          "days": 3
+        },
+        "5d": {
+          "stars": 651,
+          "observed": 2,
+          "days": 5
+        },
+        "7d": {
+          "stars": 651,
+          "observed": 2,
+          "days": 7
+        }
+      },
+      "stars": 56514,
+      "forks": 6657,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "updated_at": "2026-12-30T20:22:47Z"
+    },
+    {
+      "full_name": "DavidHDev/react-bits",
+      "name": "DavidHDev / react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent",
+        "SDK"
+      ],
+      "language": "JavaScript",
+      "color": "#f5b414",
+      "gained": "+397",
+      "trend_windows": {
+        "3d": {
+          "stars": 397,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 397,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 397,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 56795,
+      "forks": 2966,
+      "url": "https://github.com/DavidHDev/react-bits",
+      "updated_at": "2027-01-01T07:48:31Z"
+    },
+    {
+      "full_name": "OpenBMB/MiniCPM-o",
+      "name": "OpenBMB / MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "domains": [
+        "Developer Tools"
+      ],
+      "roles": [
+        "Framework"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+362",
+      "trend_windows": {
+        "3d": {
+          "stars": 362,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 362,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 362,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 28405,
+      "forks": 2229,
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "updated_at": "2026-12-31T01:27:37Z"
+    },
+    {
+      "full_name": "hatchet-dev/hatchet",
+      "name": "hatchet-dev / hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "domains": [
+        "AI/ML"
+      ],
+      "roles": [
+        "Agent",
+        "API"
+      ],
+      "language": "Go",
+      "color": "#f26e1e",
+      "gained": "+309",
+      "trend_windows": {
+        "3d": {
+          "stars": 309,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 309,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 309,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 9178,
+      "forks": 621,
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "updated_at": "2027-01-02T00:01:42Z"
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "name": "unslothai / unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+200",
+      "trend_windows": {
+        "3d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 200,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 86640,
+      "forks": 8135,
+      "url": "https://github.com/unslothai/unsloth",
+      "updated_at": "2027-01-02T03:19:38Z"
+    },
+    {
+      "full_name": "huggingface/speech-to-speech",
+      "name": "huggingface / speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "domains": [
+        "AI/ML",
+        "UI/UX"
+      ],
+      "roles": [
+        "Agent"
+      ],
+      "language": "Python",
+      "color": "#f5b414",
+      "gained": "+195",
+      "trend_windows": {
+        "3d": {
+          "stars": 195,
+          "observed": 1,
+          "days": 3
+        },
+        "5d": {
+          "stars": 195,
+          "observed": 1,
+          "days": 5
+        },
+        "7d": {
+          "stars": 195,
+          "observed": 1,
+          "days": 7
+        }
+      },
+      "stars": 14806,
+      "forks": 1814,
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "updated_at": "2026-12-26T22:36:05Z"
+    }
+  ]
+}
